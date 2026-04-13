@@ -1,0 +1,1 @@
+{"nodes": [{"id": "task", "label": "Task.ts", "file_type": "code", "source_file": "vigaplanner-server\\src\\models\\Task.ts", "source_location": "L1"}], "edges": [{"source": "task", "target": "mongoose", "relation": "imports_from", "confidence": "EXTRACTED", "source_file": "vigaplanner-server\\src\\models\\Task.ts", "source_location": "L1", "weight": 1.0}]}

@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>毛选方法分析报告 - 朋友边界问题</title>
+  <style>
+    :root {
+      --red-900: #560606;
+      --red-800: #7a0a07;
+      --red-700: #97100c;
+      --red-600: #b81611;
+      --red-500: #d52416;
+      --gold-300: #f6ddaa;
+      --gold-400: #e5c27a;
+      --gold-500: #c99745;
+      --paper-100: #f7efde;
+      --paper-200: #f2e5cb;
+      --paper-300: #ead7b2;
+      --ink-900: #351610;
+      --ink-700: #623126;
+      --ink-500: #7a5347;
+      --line-strong: rgba(122, 10, 7, 0.28);
+      --line-soft: rgba(122, 10, 7, 0.14);
+      --shadow-lg: 0 24px 60px rgba(44, 7, 4, 0.22);
+      --shadow-md: 0 12px 28px rgba(44, 7, 4, 0.14);
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-sm: 6px;
+      --page-width: 1360px;
+      --display: "STZhongsong", "Songti SC", "STSong", "SimSun", serif;
+      --body: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--body);
+      color: var(--ink-900);
+      line-height: 1.7;
+      background:
+        radial-gradient(circle at top center, rgba(255, 214, 133, 0.18), transparent 22%),
+        linear-gradient(180deg, #8b0907 0%, #c21410 18%, #cb1a12 52%, #980c0a 100%);
+      overflow-x: hidden;
+    }
+
+    body::before, body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    body::before {
+      background:
+        linear-gradient(90deg, rgba(255, 232, 180, 0.045) 0, rgba(255, 232, 180, 0) 14%, rgba(255, 232, 180, 0.03) 28%, rgba(255, 232, 180, 0) 43%, rgba(255, 232, 180, 0.03) 61%, rgba(255, 232, 180, 0) 78%, rgba(255, 232, 180, 0.04) 100%),
+        repeating-linear-gradient(135deg, rgba(255, 220, 170, 0.028) 0, rgba(255, 220, 170, 0.028) 2px, transparent 2px, transparent 8px);
+      mix-blend-mode: screen;
+      opacity: 0.52;
+    }
+
+    body::after {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255, 248, 222, 0.08), transparent 26%),
+        linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.08) 100%);
+    }
+
+    button, input, textarea, select { font: inherit; }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      max-width: var(--page-width);
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+
+    .cover, .section, .closing {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .cover {
+      border: 1px solid rgba(255, 226, 170, 0.26);
+      background:
+        radial-gradient(circle at 50% -12%, rgba(255, 229, 173, 0.26), transparent 32%),
+        linear-gradient(180deg, rgba(143, 8, 8, 0.76), rgba(103, 4, 4, 0.92)),
+        linear-gradient(180deg, var(--red-700), var(--red-900));
+      padding: 24px 28px 188px;
+    }
+
+    .cover::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px solid rgba(255, 226, 170, 0.2);
+      border-radius: calc(var(--radius-lg) - 6px);
+      pointer-events: none;
+    }
+
+    .cover::after {
+      content: "";
+      position: absolute;
+      left: -4%;
+      right: -4%;
+      bottom: -16px;
+      height: 156px;
+      background:
+        linear-gradient(180deg, rgba(255, 94, 61, 0.65), rgba(184, 7, 7, 0.96)),
+        linear-gradient(180deg, rgba(255, 220, 165, 0.12), rgba(255, 220, 165, 0));
+      clip-path: polygon(0 84%, 11% 69%, 24% 78%, 37% 61%, 50% 73%, 63% 56%, 77% 72%, 89% 62%, 100% 78%, 100% 100%, 0 100%);
+      opacity: 0.98;
+    }
+
+    .cover-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(255, 223, 173, 0.18);
+    }
+
+    .mark, .section-chip, .mini-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 34px;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(248, 223, 170, 0.44);
+      background: rgba(107, 5, 5, 0.22);
+      color: var(--gold-300);
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .mark::before, .section-chip::before, .mini-tag::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      background: linear-gradient(180deg, #fff5d8, #e9c271 78%);
+      border-radius: 2px;
+      box-shadow: 0 0 0 2px rgba(255, 223, 171, 0.12);
+    }
+
+    .edition {
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 223, 173, 0.48);
+      color: var(--gold-300);
+      background: linear-gradient(180deg, rgba(162, 11, 11, 0.42), rgba(102, 5, 5, 0.18));
+      font-family: var(--display);
+      font-size: 14px;
+      letter-spacing: 0.12em;
+    }
+
+    .cover-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.24fr) minmax(320px, 0.76fr);
+      gap: 28px;
+      align-items: start;
+    }
+
+    .cover-kicker {
+      margin: 0 0 14px;
+      color: rgba(255, 229, 183, 0.92);
+      font-size: 14px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3, h4 {
+      margin: 0;
+      font-family: var(--display);
+      font-weight: 700;
+      line-height: 1.16;
+    }
+
+    h1 {
+      font-size: clamp(46px, 6vw, 82px);
+      color: var(--gold-300);
+      letter-spacing: 0.04em;
+      text-shadow: 0 8px 18px rgba(59, 4, 3, 0.28);
+    }
+
+    .cover-summary {
+      max-width: 760px;
+      margin: 18px 0 0;
+      color: rgba(255, 236, 209, 0.92);
+      font-size: 18px;
+    }
+
+    .summary-banner {
+      margin-top: 18px;
+      padding: 14px 20px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 224, 171, 0.42);
+      background: linear-gradient(180deg, rgba(251, 236, 198, 0.96), rgba(239, 206, 138, 0.96));
+      color: var(--red-800);
+      font-family: var(--display);
+      font-size: clamp(22px, 2vw, 32px);
+      letter-spacing: 0.08em;
+      box-shadow: inset 0 -6px 18px rgba(201, 151, 69, 0.18);
+      max-width: 900px;
+    }
+
+    .meta-panel {
+      position: relative;
+      padding: 18px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(255, 227, 171, 0.42);
+      background: linear-gradient(180deg, rgba(251, 246, 232, 0.96), rgba(241, 229, 203, 0.95));
+      box-shadow: inset 0 0 0 1px rgba(201, 151, 69, 0.14);
+    }
+
+    .meta-panel::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(201, 151, 69, 0.2);
+      border-radius: 8px;
+      pointer-events: none;
+    }
+
+    .meta-grid { display: grid; gap: 10px; margin: 0; }
+
+    .meta-row {
+      display: grid;
+      gap: 5px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed rgba(122, 10, 7, 0.18);
+    }
+
+    .meta-row:last-child { border-bottom: 0; padding-bottom: 0; }
+
+    dt {
+      margin: 0;
+      color: var(--red-700);
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    dd {
+      margin: 0;
+      color: var(--ink-900);
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .skyline {
+      position: absolute;
+      left: 34px;
+      right: 34px;
+      bottom: 82px;
+      height: 104px;
+      opacity: 0.9;
+      background: linear-gradient(180deg, rgba(255, 224, 168, 0.18), rgba(255, 224, 168, 0.36));
+      clip-path: polygon(
+        0% 100%, 0% 68%, 5% 68%, 5% 42%, 8% 42%, 8% 67%, 12% 67%, 12% 22%, 15% 22%, 15% 59%,
+        20% 59%, 20% 40%, 24% 40%, 24% 74%, 29% 74%, 29% 50%, 34% 50%, 34% 28%, 39% 28%, 39% 64%,
+        44% 64%, 44% 36%, 49% 36%, 49% 78%, 54% 78%, 54% 24%, 59% 24%, 59% 60%, 64% 60%, 64% 34%,
+        69% 34%, 69% 76%, 75% 76%, 75% 26%, 81% 26%, 81% 62%, 87% 62%, 87% 38%, 93% 38%, 93% 70%, 100% 70%, 100% 100%
+      );
+      pointer-events: none;
+    }
+
+    .page-stack { display: grid; gap: 22px; margin-top: 24px; }
+
+    .section, .closing {
+      background: linear-gradient(180deg, rgba(248, 238, 216, 0.985), rgba(241, 228, 198, 0.975));
+      border: 1px solid rgba(233, 203, 145, 0.62);
+      padding: 24px 26px 28px;
+    }
+
+    .section::before, .closing::before {
+      content: "";
+      position: absolute;
+      inset: 9px;
+      border-radius: calc(var(--radius-lg) - 7px);
+      border: 1px solid rgba(201, 151, 69, 0.18);
+      pointer-events: none;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(122, 10, 7, 0.12);
+    }
+
+    .section-index {
+      margin: 0 0 6px;
+      color: var(--red-700);
+      font-size: 12px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      font-size: clamp(30px, 3vw, 46px);
+      color: var(--red-900);
+      letter-spacing: 0.05em;
+    }
+
+    .section-note {
+      margin: 8px 0 0;
+      color: var(--ink-700);
+      font-size: 15px;
+      max-width: 860px;
+    }
+
+    .section-chip {
+      color: var(--red-700);
+      background: rgba(255, 248, 232, 0.92);
+      border-color: rgba(201, 151, 69, 0.28);
+    }
+
+    .grid { display: grid; gap: 16px; }
+    .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+    .info-card, .route-card, .panel-card, .aside-card, .step-card {
+      min-height: 100%;
+      padding: 18px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(122, 10, 7, 0.1);
+      background: linear-gradient(180deg, rgba(255, 252, 244, 0.96), rgba(246, 236, 214, 0.92));
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-label {
+      margin: 0 0 10px;
+      color: var(--red-700);
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .card-value, .info-card p, .route-card p, .panel-card p, .aside-card p { margin: 0; color: var(--ink-700); font-size: 16px; }
+
+    .route-banner {
+      margin-bottom: 16px;
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(201, 151, 69, 0.34);
+      background: linear-gradient(180deg, rgba(255, 236, 196, 0.98), rgba(247, 215, 155, 0.96));
+      box-shadow: inset 0 -6px 16px rgba(201, 151, 69, 0.16);
+    }
+
+    .route-banner h3, .aside-card h3 {
+      margin-bottom: 10px;
+      color: var(--red-800);
+      font-size: 24px;
+      letter-spacing: 0.04em;
+    }
+
+    .step-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .step-card { position: relative; padding: 18px 18px 18px 56px; }
+
+    .step-no {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      width: 28px;
+      height: 28px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: linear-gradient(180deg, var(--red-700), var(--red-900));
+      color: #fff2cf;
+      font-size: 12px;
+      font-weight: 700;
+      box-shadow: 0 8px 14px rgba(122, 10, 7, 0.18);
+    }
+
+    .step-card h4 { margin-bottom: 8px; color: var(--red-900); font-size: 20px; }
+
+    .relation-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(320px, 0.7fr);
+      gap: 18px;
+      align-items: start;
+    }
+
+    .graph-panel {
+      padding: 18px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(255, 226, 169, 0.28);
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255, 221, 150, 0.16), transparent 30%),
+        linear-gradient(180deg, rgba(104, 7, 7, 0.98), rgba(66, 2, 2, 0.98));
+      box-shadow: inset 0 0 0 1px rgba(255, 226, 169, 0.08);
+    }
+
+    .graph-panel-title { color: var(--gold-300); margin-bottom: 10px; }
+
+    .graph-panel-note {
+      margin: 0 0 14px;
+      color: rgba(255, 238, 209, 0.84);
+      font-size: 15px;
+    }
+
+    .graph-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .graph-board {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(255, 227, 171, 0.18);
+      background:
+        radial-gradient(circle at 50% 42%, rgba(255, 230, 182, 0.08), transparent 32%),
+        linear-gradient(180deg, rgba(80, 0, 0, 0.86), rgba(40, 0, 0, 0.92));
+      min-height: 420px;
+    }
+
+    .graph-svg { display: block; width: 100%; height: auto; }
+
+    .graph-ring { fill: none; stroke: rgba(255, 224, 171, 0.08); stroke-width: 1.6; stroke-dasharray: 10 10; }
+
+    .graph-edge { fill: none; stroke-width: 3; stroke-linecap: round; opacity: 0.96; }
+    .graph-edge-hit { fill: none; stroke: transparent; stroke-width: 24; cursor: pointer; }
+    .edge-support { stroke: #f2d08e; }
+    .edge-conflict { stroke: #ff9072; }
+    .edge-control { stroke: #ffd9a7; stroke-dasharray: 10 8; }
+    .edge-block { stroke: #ff715d; stroke-dasharray: 6 9; }
+
+    .graph-edge-label { fill: #f7e1b8; font-size: 15px; font-family: var(--body); letter-spacing: 0.03em; }
+    .graph-node-title { fill: #fff2d2; font-size: 22px; font-family: var(--display); font-weight: 700; letter-spacing: 0.03em; text-anchor: middle; }
+    .graph-node-sub { fill: rgba(255, 239, 214, 0.84); font-size: 13px; font-family: var(--body); letter-spacing: 0.06em; text-anchor: middle; }
+    .graph-hotspot { cursor: pointer; outline: none; }
+
+    .graph-shape {
+      transition: transform 180ms ease, filter 180ms ease, stroke-width 180ms ease, opacity 180ms ease;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .graph-hotspot:hover .graph-shape, .graph-hotspot:focus-visible .graph-shape {
+      filter: brightness(1.08);
+      transform: scale(1.02);
+    }
+
+    .graph-node-core .graph-shape {
+      fill: url(#coreGlow);
+      stroke: rgba(255, 237, 205, 0.62);
+      stroke-width: 2;
+      filter: drop-shadow(0 10px 22px rgba(255, 180, 118, 0.18));
+    }
+
+    .graph-node-person .graph-shape, .graph-node-event .graph-shape {
+      stroke: rgba(255, 237, 205, 0.56);
+      stroke-width: 2;
+    }
+
+    .graph-node-person .graph-shape { fill: rgba(190, 21, 16, 0.9); }
+    .graph-node-event .graph-shape { fill: rgba(157, 12, 9, 0.92); }
+    .graph-node-org .graph-shape, .graph-node-resource .graph-shape { stroke: rgba(255, 237, 205, 0.54); stroke-width: 2; rx: 10; ry: 10; }
+    .graph-node-org .graph-shape { fill: rgba(133, 16, 11, 0.92); }
+    .graph-node-resource .graph-shape { fill: rgba(95, 8, 6, 0.96); }
+
+    .relation-aside { display: grid; gap: 16px; }
+
+    .graph-index { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+
+    .graph-index li {
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(122, 10, 7, 0.1);
+      background: linear-gradient(180deg, rgba(255, 252, 244, 0.96), rgba(246, 236, 214, 0.92));
+    }
+
+    .graph-index strong { display: block; margin-bottom: 4px; color: var(--red-700); font-size: 15px; }
+    .graph-index span, .bullet-list li { color: var(--ink-700); font-size: 15px; }
+
+    .bullet-list { display: grid; gap: 8px; margin: 0; padding-left: 18px; }
+    .bullet-list li::marker { color: var(--red-700); }
+
+    .report-table-shell {
+      overflow: hidden;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(122, 10, 7, 0.14);
+      box-shadow: var(--shadow-md);
+      background: linear-gradient(180deg, rgba(255, 252, 244, 0.98), rgba(246, 236, 214, 0.94));
+    }
+
+    .report-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+
+    .report-table th, .report-table td {
+      padding: 14px 16px;
+      vertical-align: top;
+      text-align: left;
+      border-bottom: 1px solid rgba(122, 10, 7, 0.1);
+      border-right: 1px solid rgba(122, 10, 7, 0.08);
+      word-break: break-word;
+    }
+
+    .report-table tr:last-child td { border-bottom: 0; }
+    .report-table th:last-child, .report-table td:last-child { border-right: 0; }
+
+    .report-table th {
+      color: var(--red-800);
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      background: linear-gradient(180deg, rgba(255, 240, 205, 0.98), rgba(246, 225, 181, 0.94));
+    }
+
+    .citation-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: citation; }
+
+    .citation-item {
+      display: grid;
+      grid-template-columns: 54px minmax(0, 1fr);
+      gap: 14px;
+      padding: 14px 0 0;
+      border-top: 1px solid rgba(122, 10, 7, 0.14);
+    }
+
+    .citation-item:first-child { border-top: 0; padding-top: 0; }
+
+    .citation-item::before {
+      counter-increment: citation;
+      content: "[" counter(citation) "]";
+      color: var(--red-700);
+      font-family: var(--display);
+      font-size: 22px;
+      line-height: 1.2;
+    }
+
+    .citation-item h3 { margin-bottom: 4px; color: var(--red-800); font-size: 20px; letter-spacing: 0.02em; }
+
+    .closing {
+      padding: 18px 22px;
+      background: linear-gradient(180deg, rgba(255, 241, 212, 0.98), rgba(244, 225, 188, 0.98));
+    }
+
+    .closing p { margin: 0; color: var(--ink-700); font-size: 15px; }
+    .closing strong { color: var(--red-700); }
+
+    .dialog-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 20;
+      background: rgba(30, 6, 4, 0.55);
+      backdrop-filter: blur(3px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 180ms ease;
+    }
+
+    .dialog-backdrop.is-visible { opacity: 1; pointer-events: auto; }
+
+    .graph-dialog {
+      position: fixed;
+      right: 26px;
+      bottom: 26px;
+      z-index: 21;
+      width: min(420px, calc(100vw - 32px));
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(233, 203, 145, 0.44);
+      background: linear-gradient(180deg, rgba(248, 238, 216, 0.995), rgba(241, 228, 198, 0.99));
+      box-shadow: 0 24px 50px rgba(32, 6, 4, 0.26);
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+      transition: opacity 180ms ease, transform 180ms ease;
+      overflow: hidden;
+    }
+
+    .graph-dialog.is-visible { opacity: 1; transform: translateY(0); pointer-events: auto; }
+
+    .dialog-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 18px 12px;
+      border-bottom: 1px solid rgba(122, 10, 7, 0.1);
+      background: linear-gradient(180deg, rgba(255, 241, 214, 0.96), rgba(248, 231, 191, 0.96));
+    }
+
+    .dialog-kicker { margin: 0 0 6px; color: var(--red-700); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; }
+    .dialog-title { font-size: 24px; color: var(--red-900); }
+
+    .dialog-close {
+      width: 34px;
+      height: 34px;
+      border: 1px solid rgba(122, 10, 7, 0.14);
+      border-radius: var(--radius-sm);
+      background: rgba(255, 251, 242, 0.92);
+      color: var(--red-700);
+      cursor: pointer;
+    }
+
+    .dialog-body { display: grid; gap: 14px; padding: 16px 18px 18px; }
+    .dialog-summary { margin: 0; color: var(--ink-700); font-size: 15px; }
+    .dialog-points { display: grid; gap: 10px; margin: 0; padding-left: 18px; }
+    .dialog-points li::marker { color: var(--red-700); }
+
+    @media (max-width: 1120px) {
+      .cover-grid, .grid-4, .grid-3, .grid-2, .step-grid, .relation-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 780px) {
+      .page { padding: 14px 10px 40px; }
+      .cover, .section, .closing { padding-left: 18px; padding-right: 18px; }
+      .cover { padding-bottom: 160px; }
+      .cover-topbar, .section-head { flex-direction: column; align-items: flex-start; }
+      .cover-grid, .grid-4, .grid-3, .grid-2, .step-grid, .relation-layout { grid-template-columns: 1fr; }
+      .report-table, .report-table thead, .report-table tbody, .report-table tr, .report-table th, .report-table td { display: block; width: 100%; }
+      .report-table thead { display: none; }
+      .report-table td { border-right: 0; }
+      h1 { font-size: 40px; }
+      .skyline { left: 20px; right: 20px; bottom: 70px; height: 86px; }
+      .graph-dialog { right: 12px; left: 12px; bottom: 12px; width: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="cover">
+      <div class="cover-topbar">
+        <span class="mark">毛选方法可视化报告</span>
+        <span class="edition">关系边界专题</span>
+      </div>
+
+      <div class="cover-grid">
+        <section>
+          <p class="cover-kicker">专题研判 / 结构判断 / 路线设计</p>
+          <h1>朋友边界问题分析</h1>
+          <p class="cover-summary">一位经常拉你参加比赛的朋友提出将共同优化的软件申请为自己的作品，触发了你的价值观底线。这不是简单的借用问题，而是涉及学术诚信、知识产权和关系边界的结构性冲突。</p>
+          <div class="summary-banner">明确疏远，守住底线，不必激烈对抗</div>
+        </section>
+
+        <aside class="meta-panel">
+          <dl class="meta-grid">
+            <div class="meta-row">
+              <dt>生成日期</dt>
+              <dd>2026-04-13</dd>
+            </div>
+            <div class="meta-row">
+              <dt>复杂度</dt>
+              <dd>L2 - 中等</dd>
+            </div>
+            <div class="meta-row">
+              <dt>主场景</dt>
+              <dd>关系边界</dd>
+            </div>
+            <div class="meta-row">
+              <dt>当前阶段</dt>
+              <dd>矛盾暴露期向决策期过渡</dd>
+            </div>
+            <div class="meta-row">
+              <dt>服务对象</dt>
+              <dd>你的价值观底线与长期声誉</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="skyline" aria-hidden="true"></div>
+    </header>
+
+    <div class="page-stack">
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <p class="section-index">一 / 固定骨架</p>
+            <h2>核心判断区</h2>
+            <p class="section-note">先把目标、服务对象、阶段、核心问题、控制点和当前第一要务压稳，后面的模块都围绕这一层展开。</p>
+          </div>
+          <span class="section-chip">固定骨架</span>
+        </div>
+        <div class="grid grid-3">
+          <article class="info-card">
+            <p class="card-label">用户目标</p>
+            <p class="card-value">想先听分析，再做决定——在守住底线的前提下，处理这段关系</p>
+          </article>
+          <article class="info-card">
+            <p class="card-label">服务对象</p>
+            <p class="card-value">你的价值观底线与学术诚信——这比一段合作关系更重要</p>
+          </article>
+          <article class="info-card">
+            <p class="card-label">当前阶段</p>
+            <p class="card-value">矛盾暴露期向决策期过渡——旧合作关系已破，新边界待建立</p>
+          </article>
+          <article class="info-card">
+            <p class="card-label">核心问题</p>
+            <p class="card-value">价值观层面的不可调和冲突——他认为"拿别人的东西没问题"，你认为是"偷窃"</p>
+          </article>
+          <article class="info-card">
+            <p class="card-label">关键控制点</p>
+            <p class="card-value">你的技术能力、声誉底线、未来合作选择权——这些都在你手中</p>
+          </article>
+          <article class="info-card">
+            <p class="card-label">当前第一要务</p>
+            <p class="card-value">明确表态不参与学术不端行为，同时逐步降低这段关系的能耗</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <p class="section-index">二 / 关系图</p>
+            <h2>关系结构图</h2>
+            <p class="section-note">核心矛盾是你与朋友的价值观冲突，其他关系（原始团队、未来声誉）都是这个问题的延伸。</p>
+          </div>
+          <span class="section-chip">复杂关系优先</span>
+        </div>
+
+        <div class="relation-layout">
+          <div class="graph-panel">
+            <h3 class="graph-panel-title">人物与事项关联图</h3>
+            <p class="graph-panel-note">核心矛盾：你与朋友在"知识产权归属"问题上的价值观根本冲突。点击节点查看详情。</p>
+            <div class="graph-toolbar">
+              <span class="mini-tag">节点可点</span>
+              <span class="mini-tag">关系线可点</span>
+              <span class="mini-tag">先看中心点</span>
+            </div>
+            <div class="graph-board">
+              <svg class="graph-svg" viewBox="0 0 920 480" role="img" aria-label="朋友边界问题关系图">
+                <defs>
+                  <radialGradient id="coreGlow" cx="50%" cy="50%" r="70%">
+                    <stop offset="0%" stop-color="#f7ddb0" />
+                    <stop offset="62%" stop-color="#dca657" />
+                    <stop offset="100%" stop-color="#a31810" />
+                  </radialGradient>
+                  <marker id="arrow-support" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                    <path d="M0,0 L0,6 L9,3 z" fill="#f2d08e"></path>
+                  </marker>
+                  <marker id="arrow-conflict" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                    <path d="M0,0 L0,6 L9,3 z" fill="#ff9072"></path>
+                  </marker>
+                </defs>
+
+                <circle class="graph-ring" cx="460" cy="240" r="120"></circle>
+                <circle class="graph-ring" cx="460" cy="240" r="190"></circle>
+
+                <g class="graph-hotspot" tabindex="0" role="button" aria-label="查看冲突关系详情" data-kind="关系线" data-title="你 ↔ 朋友" data-summary="这是当前的主导矛盾——价值观层面的根本冲突。" data-points="他认为拿别人的作品申请自己的软件没问题|你认为是盗取劳动成果，触碰了学术诚信底线|这不是沟通能解决的，是原则性的不可调和">
+                  <path class="graph-edge-hit" d="M460 240 C360 190, 300 165, 220 145"></path>
+                  <path class="graph-edge edge-conflict graph-shape" marker-end="url(#arrow-conflict)" d="M460 240 C360 190, 300 165, 220 145"></path>
+                  <text class="graph-edge-label" x="310" y="170">价值观冲突</text>
+                </g>
+
+                <g class="graph-hotspot" tabindex="0" role="button" aria-label="查看依赖关系详情" data-kind="关系线" data-title="朋友 → 比赛机会" data-summary="朋友的核心价值在于提供比赛机会，而非执行能力。" data-points="他一般不做事，主要作用是拉你参加比赛|这解释了为什么你之前容忍他的为人|但现在这个价值被他的提议抵消了">
+                  <path class="graph-edge-hit" d="M220 145 C300 100, 380 80, 460 60"></path>
+                  <path class="graph-edge edge-control graph-shape" marker-end="url(#arrow-support)" d="M220 145 C300 100, 380 80, 460 60"></path>
+                  <text class="graph-edge-label" x="340" y="95">资源整合</text>
+                </g>
+
+                <g class="graph-hotspot" tabindex="0" role="button" aria-label="查看阻断关系详情" data-kind="关系线" data-title="原始团队 → 软件作品" data-summary="这是整个问题的根源——软件的真实归属权在原始团队。" data-points="软件是本校其他团队做的，你们只是优化|原始团队拥有真正的知识产权|朋友的提议本质是学术不端">
+                  <path class="graph-edge-hit" d="M700 145 C620 190, 560 215, 460 240"></path>
+                  <path class="graph-edge edge-block graph-shape" marker-end="url(#arrow-conflict)" d="M700 145 C620 190, 560 215, 460 240"></path>
+                  <text class="graph-edge-label" x="610" y="170">真实归属</text>
+                </g>
+
+                <g class="graph-hotspot" tabindex="0" role="button" aria-label="查看影响关系详情" data-kind="关系线" data-title="你 → 未来声誉" data-summary="你的选择会影响你的长期声誉和学术诚信记录。" data-points="如果参与这个提议，你的声誉会受损|守住底线会赢得尊重|技术能力是你的核心资产，声誉是放大器">
+                  <path class="graph-edge-hit" d="M460 240 C460 320, 460 380, 460 420"></path>
+                  <path class="graph-edge edge-support graph-shape" marker-end="url(#arrow-support)" d="M460 240 C460 320, 460 380, 460 420"></path>
+                  <text class="graph-edge-label" x="475" y="340">长期影响</text>
+                </g>
+
+                <g class="graph-hotspot graph-node-core" tabindex="0" role="button" aria-label="查看中心节点详情" data-kind="核心节点" data-title="价值观冲突" data-summary="这是当前的主矛盾——你认为"盗取劳动成果"是错误的，他认为没问题。" data-points="这不是误会，是原则分歧|沟通无法弥合，只能做选择|你的底线是学术诚信，他的底线是结果导向">
+                  <circle class="graph-shape" cx="460" cy="240" r="75"></circle>
+                  <text class="graph-node-title" x="460" y="228">价值观冲突</text>
+                  <text class="graph-node-sub" x="460" y="255">核心矛盾</text>
+                </g>
+
+                <g class="graph-hotspot graph-node-person" tabindex="0" role="button" aria-label="查看朋友详情" data-kind="人物节点" data-title="朋友" data-summary="资源整合者，结果导向，对学术诚信缺乏敬畏。" data-points="经常拉你参加比赛，提供机会|一般不做事，主要做组织|提出将他人作品申请为自己的软件|暴露了他的底层价值观">
+                  <circle class="graph-shape" cx="220" cy="145" r="55"></circle>
+                  <text class="graph-node-title" x="220" y="140">朋友</text>
+                  <text class="graph-node-sub" x="220" y="165">资源整合者</text>
+                </g>
+
+                <g class="graph-hotspot graph-node-person" tabindex="0" role="button" aria-label="查看你的详情" data-kind="人物节点" data-title="你" data-summary="技术执行者，有清晰的价值观底线，正在面临选择。" data-points="负责技术实现和优化工作|对学术诚信有清晰底线|目前采取冷处理，但尚未明确表态|需要做出明确决策">
+                  <circle class="graph-shape" cx="460" cy="420" r="55"></circle>
+                  <text class="graph-node-title" x="460" y="415">你</text>
+                  <text class="graph-node-sub" x="460" y="440">技术执行者</text>
+                </g>
+
+                <g class="graph-hotspot graph-node-org" tabindex="0" role="button" aria-label="查看原始团队详情" data-kind="组织节点" data-title="原始团队" data-summary="软件的真正创作者，拥有知识产权。" data-points="本校但不认识的团队|创作了软件的核心部分|你们只是在此基础上做了优化|他们的劳动成果不应被侵占">
+                  <rect class="graph-shape" x="620" y="95" width="160" height="90"></rect>
+                  <text class="graph-node-title" x="700" y="135">原始团队</text>
+                  <text class="graph-node-sub" x="700" y="160">真实创作者</text>
+                </g>
+
+                <g class="graph-hotspot graph-node-event" tabindex="0" role="button" aria-label="查看比赛机会详情" data-kind="事项节点" data-title="比赛机会" data-summary="朋友提供的核心价值，但不足以抵消他的提议带来的负面影响。" data-points="朋友的主要贡献是拉你参加比赛|这让你获得了锻炼和展示机会|但这个价值被他现在的提议抵消了|你需要重新评估这段关系的价值">
+                  <circle class="graph-shape" cx="460" cy="60" r="50"></circle>
+                  <text class="graph-node-title" x="460" y="55">比赛机会</text>
+                  <text class="graph-node-sub" x="460" y="80">朋友提供的价值</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <aside class="relation-aside">
+            <article class="aside-card">
+              <h3>关系索引</h3>
+              <ul class="graph-index">
+                <li>
+                  <strong>你 ↔ 朋友</strong>
+                  <span>价值观冲突——主导矛盾，原则性分歧</span>
+                </li>
+                <li>
+                  <strong>朋友 → 比赛机会</strong>
+                  <span>资源整合——他提供的核心价值</span>
+                </li>
+                <li>
+                  <strong>原始团队 → 软件作品</strong>
+                  <span>真实归属——知识产权的真正拥有者</span>
+                </li>
+                <li>
+                  <strong>你 → 未来声誉</strong>
+                  <span>长期影响——你的选择决定你的声誉走向</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="aside-card">
+              <h3>核心洞察</h3>
+              <ul class="bullet-list">
+                <li>这不是误会，是原则性的价值观冲突</li>
+                <li>朋友提供的比赛机会价值，被他现在的提议抵消</li>
+                <li>你的底线是学术诚信，这是不可退让的</li>
+                <li>明确疏远是最好的选择，不必激烈对抗</li>
+              </ul>
+            </article>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <p class="section-index">三 / 建议路线</p>
+            <h2>建议路线区</h2>
+            <p class="section-note">明确疏远，守住底线，不必激烈对抗。把能耗降到最低，把声誉守到最稳。</p>
+          </div>
+          <span class="section-chip">固定骨架</span>
+        </div>
+
+        <div class="route-banner">
+          <h3>温和疏远路线</h3>
+          <p>不需要激烈对抗，也不需要专门去"谈"，用冷处理和逐步降低互动频率来自然淡化这段关系。守住底线的同时，避免不必要的冲突。</p>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="route-card">
+            <p class="card-label">成立前提</p>
+            <p>① 你有清晰的价值判断 ② 你有独立的技术能力 ③ 你不依赖他获取比赛机会</p>
+          </article>
+          <article class="route-card">
+            <p class="card-label">当前支点</p>
+            <p>你的技术能力和学术诚信底线——这是你最可靠的底盘</p>
+          </article>
+          <article class="route-card">
+            <p class="card-label">底盘供给</p>
+            <p>你的专业能力、清晰的价值观、未来可建立的健康合作关系</p>
+          </article>
+        </div>
+
+        <div class="grid grid-2" style="margin-top:16px;">
+          <article class="route-card">
+            <p class="card-label">路线说明</p>
+            <p>不需要专门去"断交"或"谈判"，继续你现在的冷处理，逐步降低回应频率，让关系自然淡化。如果他再提软件申请的事，明确表态"我觉得这样不太合适"。</p>
+          </article>
+          <article class="route-card">
+            <p class="card-label">规则重写点</p>
+            <p>从"他拉我参赛，我出力"的合作模式，转变为"各自独立，不再深度合作"的边界模式。不再默认接受他的邀请。</p>
+          </article>
+        </div>
+
+        <div class="step-grid">
+          <article class="step-card">
+            <span class="step-no">1</span>
+            <h4>明确表态</h4>
+            <p>如果他再提软件申请，直接说："我觉得这样不太合适，原始团队的劳动成果我们应该尊重。"</p>
+          </article>
+          <article class="step-card">
+            <span class="step-no">2</span>
+            <h4>降低能耗</h4>
+            <p>继续冷处理，减少回应频率，不再主动参与他组织的活动，让关系自然淡化。</p>
+          </article>
+          <article class="step-card">
+            <span class="step-no">3</span>
+            <h4>转移重心</h4>
+            <p>把精力放在真正值得的合作关系上，寻找价值观一致的合作伙伴，建立健康的合作模式。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <p class="section-index">四 / 下一步行动</p>
+            <h2>下一步行动区</h2>
+            <p class="section-note">近期动作、观察点和风险提醒，形成可执行的闭环。</p>
+          </div>
+          <span class="section-chip">固定骨架</span>
+        </div>
+        <div class="grid grid-3">
+          <article class="info-card">
+            <p class="card-label">近期动作</p>
+            <p>① 如果他再提软件申请，用一句话明确表态 ② 继续冷处理，降低回应频率 ③ 寻找其他比赛渠道或独立参赛</p>
+          </article>
+          <article class="info-card">
+            <p class="card-label">观察点</p>
+            <p>正面信号：你感到轻松，不再内耗；负面信号：他继续施压或散布对你不利的言论</p>
+          </article>
+          <article class="info-card">
+            <p class="card-label">风险提醒</p>
+            <p>不要试图"教育"他改变价值观；不要陷入"是不是我太较真"的自我怀疑；不要默许参与学术不端</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <p class="section-index">五 / 结构拆解</p>
+            <h2>主要矛盾分析</h2>
+            <p class="section-note">区分表层问题和深层问题，明确主次关系。</p>
+          </div>
+          <span class="section-chip">按需保留</span>
+        </div>
+        <div class="grid grid-3">
+          <article class="panel-card">
+            <p class="card-label">核心问题（主导矛盾）</p>
+            <p>你与朋友在"知识产权归属"问题上的价值观根本冲突。他认为"拿别人的东西没问题"，你认为是"偷窃"。这是原则性的不可调和。</p>
+          </article>
+          <article class="panel-card">
+            <p class="card-label">次级问题</p>
+            <p>你对他为人风格的不认同（"一般不做事"）、冷处理带来的社交尴尬、可能失去的比赛机会等。这些都不应干扰核心判断。</p>
+          </article>
+          <article class="panel-card">
+            <p class="card-label">暂不优先处理</p>
+            <p>是否需要向他解释你的价值观、如何修复关系、他是否会改变等。这些问题在当前阶段不应占用你的精力。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <p class="section-index">六 / 路线比较</p>
+            <h2>可选路线比较</h2>
+            <p class="section-note">比较不同选择的利弊，确认推荐路线的合理性。</p>
+          </div>
+          <span class="section-chip">按需保留</span>
+        </div>
+        <div class="grid grid-3">
+          <article class="panel-card">
+            <h3 style="color: var(--red-800); margin-bottom: 12px;">路线A：温和疏远（推荐）</h3>
+            <p><strong>适用前提：</strong>你有独立能力，不想撕破脸</p>
+            <p><strong>关键动作：</strong>明确表态不参与，冷处理降低互动</p>
+            <p><strong>主要风险：</strong>关系淡化需要时间</p>
+            <p><strong>预期结果：</strong>守住底线，能耗最低，声誉无损</p>
+          </article>
+          <article class="panel-card">
+            <h3 style="color: var(--red-800); margin-bottom: 12px;">路线B：直接断交</h3>
+            <p><strong>适用前提：</strong>你不在乎圈子重叠，想彻底了断</p>
+            <p><strong>关键动作：</strong>明确告知无法继续合作，删除联系方式</p>
+            <p><strong>主要风险：</strong>可能引发冲突，圈子内产生传言</p>
+            <p><strong>预期结果：</strong>彻底切割，但可能带来短期社交成本</p>
+          </article>
+          <article class="panel-card">
+            <h3 style="color: var(--red-800); margin-bottom: 12px;">路线C：试图沟通</h3>
+            <p><strong>适用前提：</strong>你认为他可能理解你的立场</p>
+            <p><strong>关键动作：</strong>深入沟通价值观差异，寻求共识</p>
+            <p><strong>主要风险：</strong>价值观层面难以调和，可能陷入无效争论</p>
+            <p><strong>预期结果：</strong>大概率无效，浪费精力</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <p class="section-index">七 / 资源与约束</p>
+            <h2>资源与约束分析</h2>
+            <p class="section-note">评估你的资源禀赋和行动边界。</p>
+          </div>
+          <span class="section-chip">按需保留</span>
+        </div>
+        <div class="grid grid-4">
+          <article class="panel-card">
+            <p class="card-label">关键资源</p>
+            <p>技术能力、清晰的价值观、独立参赛的能力、良好的声誉基础</p>
+          </article>
+          <article class="panel-card">
+            <p class="card-label">当前支点</p>
+            <p>你的学术诚信底线——这是最可靠的支点，不能退让</p>
+          </article>
+          <article class="panel-card">
+            <p class="card-label">底盘供给</p>
+            <p>专业能力让你有选择权，清晰的价值观让你不内耗</p>
+          </article>
+          <article class="panel-card">
+            <p class="card-label">主要约束</p>
+            <p>圈子重叠可能需要见面，不想撕破脸的社交顾虑</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <p class="section-index">八 / 执行计划</p>
+            <h2>执行计划</h2>
+            <p class="section-note">分阶段的具体行动安排。</p>
+          </div>
+          <span class="section-chip">按需保留</span>
+        </div>
+        <div class="grid grid-3">
+          <article class="panel-card">
+            <p class="card-label">24小时内</p>
+            <p>如果他还提软件申请，准备好一句话回应："我觉得这样不太合适，原始团队的劳动成果我们应该尊重。"</p>
+          </article>
+          <article class="panel-card">
+            <p class="card-label">7天内</p>
+            <p>继续冷处理，降低回应频率；寻找其他比赛渠道或考虑独立参赛；观察自己的情绪变化，确认是否感到轻松</p>
+          </article>
+          <article class="panel-card">
+            <p class="card-label">30天内</p>
+            <p>关系应自然淡化到不再深度合作的程度；建立新的健康合作关系；复盘这次经历，强化自己的边界意识</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <p class="section-index">九 / 方法出处</p>
+            <h2>方法出处</h2>
+            <p class="section-note">本次分析调用的毛选方法论来源。</p>
+          </div>
+          <span class="section-chip">按需保留</span>
+        </div>
+        <ol class="citation-list">
+          <li class="citation-item">
+            <div>
+              <h3>《实践论》</h3>
+              <p>用于强调判断必须基于具体事实——朋友的提议暴露了他的真实价值观，这是客观事实。</p>
+            </div>
+          </li>
+          <li class="citation-item">
+            <div>
+              <h3>《矛盾论》</h3>
+              <p>用于区分主要矛盾和次要矛盾——价值观冲突是主导矛盾，其他都是次要的。</p>
+            </div>
+          </li>
+          <li class="citation-item">
+            <div>
+              <h3>《论持久战》</h3>
+              <p>用于阶段判断——当前处于"矛盾暴露期向决策期过渡"，需要明确战略方针。</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </div>
+
+    <footer class="closing">
+      <p><strong>教员的话：</strong>"凡是反动的东西，你不打，他就不倒。这也和扫地一样，扫帚不到，灰尘照例不会自己跑掉。"你不需要去"打"他，但你需要<strong>明确地走开</strong>。这不是无情，而是对自己价值观的负责。</p>
+    </footer>
+  </main>
+
+  <div class="dialog-backdrop" id="graph-backdrop"></div>
+  <section class="graph-dialog" id="graph-dialog" aria-hidden="true" aria-labelledby="graph-dialog-title">
+    <div class="dialog-header">
+      <div>
+        <p class="dialog-kicker" id="graph-dialog-kind">关系详情</p>
+        <h2 class="dialog-title" id="graph-dialog-title">点击图中节点或关系线查看详情</h2>
+      </div>
+      <button class="dialog-close" id="graph-dialog-close" type="button" aria-label="关闭关系详情">×</button>
+    </div>
+    <div class="dialog-body">
+      <p class="dialog-summary" id="graph-dialog-summary">这里显示该节点或该关系在局面中的含义。</p>
+      <ul class="dialog-points" id="graph-dialog-points"></ul>
+    </div>
+  </section>
+
+  <script>
+    (() => {
+      const hotspots = document.querySelectorAll('.graph-hotspot');
+      const dialog = document.getElementById('graph-dialog');
+      const backdrop = document.getElementById('graph-backdrop');
+      const closeButton = document.getElementById('graph-dialog-close');
+      const kindEl = document.getElementById('graph-dialog-kind');
+      const titleEl = document.getElementById('graph-dialog-title');
+      const summaryEl = document.getElementById('graph-dialog-summary');
+      const pointsEl = document.getElementById('graph-dialog-points');
+
+      function openDialog(source) {
+        const title = source.dataset.title || '未命名节点';
+        const kind = source.dataset.kind || '关系详情';
+        const summary = source.dataset.summary || '此处补充这条关系或这个节点为什么重要。';
+        const points = (source.dataset.points || '').split('|').map(item => item.trim()).filter(Boolean);
+
+        kindEl.textContent = kind;
+        titleEl.textContent = title;
+        summaryEl.textContent = summary;
+        pointsEl.innerHTML = '';
+
+        if (points.length === 0) {
+          const li = document.createElement('li');
+          li.textContent = '补充说明该节点或关系的重要含义。';
+          pointsEl.appendChild(li);
+        } else {
+          points.forEach(point => {
+            const li = document.createElement('li');
+            li.textContent = point;
+            pointsEl.appendChild(li);
+          });
+        }
+
+        dialog.classList.add('is-visible');
+        backdrop.classList.add('is-visible');
+        dialog.setAttribute('aria-hidden', 'false');
+      }
+
+      function closeDialog() {
+        dialog.classList.remove('is-visible');
+        backdrop.classList.remove('is-visible');
+        dialog.setAttribute('aria-hidden', 'true');
+      }
+
+      hotspots.forEach(hotspot => {
+        hotspot.addEventListener('click', () => openDialog(hotspot));
+        hotspot.addEventListener('keydown', event => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            openDialog(hotspot);
+          }
+        });
+      });
+
+      backdrop.addEventListener('click', closeDialog);
+      closeButton.addEventListener('click', closeDialog);
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+          closeDialog();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

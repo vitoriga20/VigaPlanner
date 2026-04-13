@@ -1,0 +1,43 @@
+{
+  "name": "vigaplanner-server",
+  "version": "1.0.0",
+  "description": "VigaPlanner backend service built with Koa, TypeScript, and MongoDB.",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "test": "jest",
+    "init:admin": "ts-node-dev --transpile-only scripts/init-admin.ts"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@koa/router": "^12.0.0",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "joi": "^17.13.0",
+    "jsonwebtoken": "^9.0.2",
+    "koa": "^2.15.0",
+    "koa-bodyparser": "^4.4.0",
+    "koa2-cors": "^2.0.6",
+    "mongoose": "^8.6.0",
+    "winston": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/jsonwebtoken": "^9.0.7",
+    "@types/koa": "^2.15.0",
+    "@types/koa__router": "^12.0.0",
+    "@types/koa-bodyparser": "^4.3.12",
+    "@types/koa2-cors": "^2.0.5",
+    "mongodb-memory-server": "^11.0.0",
+    "@types/node": "^20.11.30",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4",
+    "ts-jest": "^29.1.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.6.3"
+  }
+}

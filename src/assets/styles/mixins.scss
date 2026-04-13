@@ -1,0 +1,88 @@
+@use './variables' as *;
+
+// 玻璃拟态卡片
+@mixin glass-card($bg-opacity: 0.55, $blur: 16px) {
+  background: rgba(255, 255, 255, $bg-opacity);
+  backdrop-filter: blur($blur) saturate(180%);
+  -webkit-backdrop-filter: blur($blur) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: $border-radius-lg;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  transition: $transition-base;
+  
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 
+      0 12px 40px rgba(0, 0, 0, 0.12),
+      inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    background: rgba(255, 255, 255, $bg-opacity + 0.1);
+  }
+}
+
+// 动漫风格按钮
+@mixin anime-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-sm $spacing-md;
+  background: linear-gradient(135deg, $sakura-light, $sakura);
+  border: none;
+  border-radius: $border-radius;
+  color: $white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: $transition-base;
+  box-shadow: 0 4px 12px rgba($sakura, 0.3);
+  
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba($sakura, 0.4);
+  }
+  
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+// 文本截断
+@mixin text-ellipsis($lines: 1) {
+  @if $lines == 1 {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  } @else {
+    display: -webkit-box;
+    -webkit-line-clamp: $lines;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+// Flex 居中
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// 绝对定位居中
+@mixin absolute-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+// 渐变背景
+@mixin gradient-bg($direction: to bottom, $start: $sakura-light, $end: $sakura) {
+  background: linear-gradient($direction, $start, $end);
+}
+
+// 动画关键帧
+@mixin keyframes($name) {
+  @keyframes #{$name} {
+    @content;
+  }
+}

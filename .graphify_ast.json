@@ -1,0 +1,5767 @@
+{
+  "nodes": [
+    {
+      "id": "run_graphify_update",
+      "label": "run_graphify_update.py",
+      "file_type": "code",
+      "source_file": "run_graphify_update.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "vite_config",
+      "label": "vite.config.ts",
+      "file_type": "code",
+      "source_file": "vite.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "main",
+      "label": "main.ts",
+      "file_type": "code",
+      "source_file": "src\\main.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "auth",
+      "label": "auth.ts",
+      "file_type": "code",
+      "source_file": "src\\api\\auth.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "index",
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "src\\api\\index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "request",
+      "label": "request.ts",
+      "file_type": "code",
+      "source_file": "src\\api\\request.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "request_subscribetokenrefresh",
+      "label": "subscribeTokenRefresh()",
+      "file_type": "code",
+      "source_file": "src\\api\\request.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "request_ontokenrefreshed",
+      "label": "onTokenRefreshed()",
+      "file_type": "code",
+      "source_file": "src\\api\\request.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "index",
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "src\\router\\index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "auth",
+      "label": "auth.ts",
+      "file_type": "code",
+      "source_file": "src\\stores\\auth.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "index",
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "src\\stores\\index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "log",
+      "label": "log.ts",
+      "file_type": "code",
+      "source_file": "src\\stores\\log.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "settings",
+      "label": "settings.ts",
+      "file_type": "code",
+      "source_file": "src\\stores\\settings.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "stats",
+      "label": "stats.ts",
+      "file_type": "code",
+      "source_file": "src\\stores\\stats.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "task",
+      "label": "task.ts",
+      "file_type": "code",
+      "source_file": "src\\stores\\task.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "user",
+      "label": "user.ts",
+      "file_type": "code",
+      "source_file": "src\\stores\\user.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "achievement",
+      "label": "achievement.ts",
+      "file_type": "code",
+      "source_file": "src\\types\\achievement.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "api",
+      "label": "api.ts",
+      "file_type": "code",
+      "source_file": "src\\types\\api.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "index",
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "src\\types\\index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "log",
+      "label": "log.ts",
+      "file_type": "code",
+      "source_file": "src\\types\\log.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "settings",
+      "label": "settings.ts",
+      "file_type": "code",
+      "source_file": "src\\types\\settings.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "stats",
+      "label": "stats.ts",
+      "file_type": "code",
+      "source_file": "src\\types\\stats.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "task",
+      "label": "task.ts",
+      "file_type": "code",
+      "source_file": "src\\types\\task.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "user",
+      "label": "user.ts",
+      "file_type": "code",
+      "source_file": "src\\types\\user.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "date",
+      "label": "date.ts",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "date_formatdate",
+      "label": "formatDate()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "date_formatdatetime",
+      "label": "formatDateTime()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "date_istoday",
+      "label": "isToday()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "date_isyesterday",
+      "label": "isYesterday()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "date_istomorrow",
+      "label": "isTomorrow()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "date_isfuture",
+      "label": "isFuture()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "date_ispast",
+      "label": "isPast()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "date_issameday",
+      "label": "isSameDay()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "date_getdaysdifference",
+      "label": "getDaysDifference()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "date_adddays",
+      "label": "addDays()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "date_startofday",
+      "label": "startOfDay()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L43"
+    },
+    {
+      "id": "date_endofday",
+      "label": "endOfDay()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "date_getweekdays",
+      "label": "getWeekDays()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L51"
+    },
+    {
+      "id": "date_getmonthdays",
+      "label": "getMonthDays()",
+      "file_type": "code",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L56"
+    },
+    {
+      "id": "export",
+      "label": "export.ts",
+      "file_type": "code",
+      "source_file": "src\\utils\\export.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "export_exportalldata",
+      "label": "exportAllData()",
+      "file_type": "code",
+      "source_file": "src\\utils\\export.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "import",
+      "label": "import.ts",
+      "file_type": "code",
+      "source_file": "src\\utils\\import.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "import_importalldata",
+      "label": "importAllData()",
+      "file_type": "code",
+      "source_file": "src\\utils\\import.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "migration",
+      "label": "migration.ts",
+      "file_type": "code",
+      "source_file": "src\\utils\\migration.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "migration_migrateentry",
+      "label": "migrateEntry()",
+      "file_type": "code",
+      "source_file": "src\\utils\\migration.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "migration_migratelog",
+      "label": "migrateLog()",
+      "file_type": "code",
+      "source_file": "src\\utils\\migration.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "migration_migratelogs",
+      "label": "migrateLogs()",
+      "file_type": "code",
+      "source_file": "src\\utils\\migration.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "points",
+      "label": "points.ts",
+      "file_type": "code",
+      "source_file": "src\\utils\\points.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "points_calculatepoints",
+      "label": "calculatePoints()",
+      "file_type": "code",
+      "source_file": "src\\utils\\points.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "points_getlevelbypoints",
+      "label": "getLevelByPoints()",
+      "file_type": "code",
+      "source_file": "src\\utils\\points.ts",
+      "source_location": "L90"
+    },
+    {
+      "id": "points_getpointstonextlevel",
+      "label": "getPointsToNextLevel()",
+      "file_type": "code",
+      "source_file": "src\\utils\\points.ts",
+      "source_location": "L99"
+    },
+    {
+      "id": "points_getprogresstonextlevel",
+      "label": "getProgressToNextLevel()",
+      "file_type": "code",
+      "source_file": "src\\utils\\points.ts",
+      "source_location": "L105"
+    },
+    {
+      "id": "storage",
+      "label": "storage.ts",
+      "file_type": "code",
+      "source_file": "src\\utils\\storage.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "storage_getstorage",
+      "label": "getStorage()",
+      "file_type": "code",
+      "source_file": "src\\utils\\storage.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "storage_setstorage",
+      "label": "setStorage()",
+      "file_type": "code",
+      "source_file": "src\\utils\\storage.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "storage_removestorage",
+      "label": "removeStorage()",
+      "file_type": "code",
+      "source_file": "src\\utils\\storage.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "storage_clearstorage",
+      "label": "clearStorage()",
+      "file_type": "code",
+      "source_file": "src\\utils\\storage.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "uuid",
+      "label": "uuid.ts",
+      "file_type": "code",
+      "source_file": "src\\utils\\uuid.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "uuid_generateuuid",
+      "label": "generateUUID()",
+      "file_type": "code",
+      "source_file": "src\\utils\\uuid.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "jest_config",
+      "label": "jest.config.js",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\jest.config.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "init_admin",
+      "label": "init-admin.js",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\scripts\\init-admin.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "init_admin_initadmin",
+      "label": "initAdmin()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\scripts\\init-admin.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "init_admin",
+      "label": "init-admin.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\scripts\\init-admin.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "init_admin_initadmin",
+      "label": "initAdmin()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\scripts\\init-admin.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "app",
+      "label": "app.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\app.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_createapp",
+      "label": "createApp()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\app.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "server",
+      "label": "server.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\server.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "server_bootstrap",
+      "label": "bootstrap()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\server.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "database",
+      "label": "database.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\config\\database.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "database_connectdatabase",
+      "label": "connectDatabase()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\config\\database.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "index",
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\config\\index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "achievement_controller",
+      "label": "achievement.controller.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\achievement.controller.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "achievement_controller_achievementcontroller",
+      "label": "AchievementController",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\achievement.controller.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "achievement_controller_achievementcontroller_list",
+      "label": ".list()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\achievement.controller.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "achievement_controller_achievementcontroller_types",
+      "label": ".types()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\achievement.controller.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "auth_controller",
+      "label": "auth.controller.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "auth_controller_touserresponse",
+      "label": "toUserResponse()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "auth_controller_authcontroller",
+      "label": "AuthController",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "auth_controller_authcontroller_login",
+      "label": ".login()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "auth_controller_authcontroller_autologin",
+      "label": ".autoLogin()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "auth_controller_authcontroller_refresh",
+      "label": ".refresh()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L44"
+    },
+    {
+      "id": "auth_controller_authcontroller_changepassword",
+      "label": ".changePassword()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L54"
+    },
+    {
+      "id": "auth_controller_authcontroller_logout",
+      "label": ".logout()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L64"
+    },
+    {
+      "id": "record_controller",
+      "label": "record.controller.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "record_controller_recordcontroller",
+      "label": "RecordController",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "record_controller_recordcontroller_list",
+      "label": ".list()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "record_controller_recordcontroller_getone",
+      "label": ".getOne()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "record_controller_recordcontroller_create",
+      "label": ".create()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "record_controller_recordcontroller_update",
+      "label": ".update()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "record_controller_recordcontroller_deleteone",
+      "label": ".deleteOne()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "record_controller_recordcontroller_bytask",
+      "label": ".byTask()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "record_controller_recordcontroller_bydate",
+      "label": ".byDate()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "sync_controller",
+      "label": "sync.controller.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\sync.controller.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "sync_controller_synccontroller",
+      "label": "SyncController",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\sync.controller.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "sync_controller_synccontroller_download",
+      "label": ".download()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\sync.controller.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "sync_controller_synccontroller_upload",
+      "label": ".upload()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\sync.controller.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "sync_controller_synccontroller_merge",
+      "label": ".merge()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\sync.controller.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "task_controller",
+      "label": "task.controller.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "task_controller_taskcontroller",
+      "label": "TaskController",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "task_controller_taskcontroller_list",
+      "label": ".list()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "task_controller_taskcontroller_getone",
+      "label": ".getOne()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "task_controller_taskcontroller_create",
+      "label": ".create()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "task_controller_taskcontroller_update",
+      "label": ".update()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "task_controller_taskcontroller_deleteone",
+      "label": ".deleteOne()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "task_controller_taskcontroller_getdates",
+      "label": ".getDates()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "user_controller",
+      "label": "user.controller.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "user_controller_touserresponse",
+      "label": "toUserResponse()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "user_controller_usercontroller",
+      "label": "UserController",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "user_controller_usercontroller_me",
+      "label": ".me()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "user_controller_usercontroller_updateme",
+      "label": ".updateMe()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "user_controller_usercontroller_updatesettings",
+      "label": ".updateSettings()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "user_controller_usercontroller_stats",
+      "label": ".stats()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "user_controller_usercontroller_achievements",
+      "label": ".achievements()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L44"
+    },
+    {
+      "id": "auth",
+      "label": "auth.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\middlewares\\auth.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "auth_authmiddleware",
+      "label": "authMiddleware()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\middlewares\\auth.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "errorhandler",
+      "label": "errorHandler.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\middlewares\\errorHandler.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "errorhandler_errorhandler",
+      "label": "errorHandler()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\middlewares\\errorHandler.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "logger",
+      "label": "logger.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\middlewares\\logger.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "logger_requestlogger",
+      "label": "requestLogger()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\middlewares\\logger.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "ratelimiter",
+      "label": "rateLimiter.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\middlewares\\rateLimiter.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "ratelimiter_ratelimiter",
+      "label": "rateLimiter()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\middlewares\\rateLimiter.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "validator",
+      "label": "validator.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\middlewares\\validator.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "validator_validate",
+      "label": "validate()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\middlewares\\validator.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "achievement",
+      "label": "Achievement.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\models\\Achievement.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "index",
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\models\\index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "log",
+      "label": "Log.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\models\\Log.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "record",
+      "label": "Record.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\models\\Record.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "task",
+      "label": "Task.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\models\\Task.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "user",
+      "label": "User.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\models\\User.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "achievement_routes",
+      "label": "achievement.routes.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\routes\\achievement.routes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "auth_routes",
+      "label": "auth.routes.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\routes\\auth.routes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "index",
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\routes\\index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "record_routes",
+      "label": "record.routes.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\routes\\record.routes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "sync_routes",
+      "label": "sync.routes.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\routes\\sync.routes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "task_routes",
+      "label": "task.routes.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\routes\\task.routes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "user_routes",
+      "label": "user.routes.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\routes\\user.routes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "achievement_service",
+      "label": "achievement.service.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "achievement_service_parseymd",
+      "label": "parseYMD()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "achievement_service_subtractdays",
+      "label": "subtractDays()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "achievement_service_adddays",
+      "label": "addDays()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "achievement_service_daysinmonth",
+      "label": "daysInMonth()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "achievement_service_getuserstreakdays",
+      "label": "getUserStreakDays()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L36"
+    },
+    {
+      "id": "achievement_service_getusermonthcompletionrate",
+      "label": "getUserMonthCompletionRate()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L55"
+    },
+    {
+      "id": "achievement_service_achievementservice",
+      "label": "AchievementService",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L80"
+    },
+    {
+      "id": "achievement_service_achievementservice_listtypes",
+      "label": ".listTypes()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L81"
+    },
+    {
+      "id": "achievement_service_achievementservice_listuserachievements",
+      "label": ".listUserAchievements()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L85"
+    },
+    {
+      "id": "achievement_service_achievementservice_checkandawardachievements",
+      "label": ".checkAndAwardAchievements()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L90"
+    },
+    {
+      "id": "auth_service",
+      "label": "auth.service.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "auth_service_authservice",
+      "label": "AuthService",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "auth_service_authservice_login",
+      "label": ".login()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "auth_service_authservice_autologin",
+      "label": ".autoLogin()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L39"
+    },
+    {
+      "id": "auth_service_authservice_refresh",
+      "label": ".refresh()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L65"
+    },
+    {
+      "id": "auth_service_authservice_changepassword",
+      "label": ".changePassword()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L89"
+    },
+    {
+      "id": "auth_service_authservice_logout",
+      "label": ".logout()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L111"
+    },
+    {
+      "id": "log_service",
+      "label": "log.service.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\log.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "log_service_addlog",
+      "label": "addLog()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\log.service.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "points_service",
+      "label": "points.service.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "points_service_getlevelbypoints",
+      "label": "getLevelByPoints()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "points_service_getpointstonextlevel",
+      "label": "getPointsToNextLevel()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "points_service_getprogresstonextlevel",
+      "label": "getProgressToNextLevel()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L36"
+    },
+    {
+      "id": "points_service_getscoreratio",
+      "label": "getScoreRatio()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L46"
+    },
+    {
+      "id": "points_service_computerecordpoints",
+      "label": "computeRecordPoints()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L51"
+    },
+    {
+      "id": "points_service_recomputetaskpointsandupdateuser",
+      "label": "recomputeTaskPointsAndUpdateUser()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L61"
+    },
+    {
+      "id": "record_crud_service",
+      "label": "record-crud.service.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "record_crud_service_recordcrudservice",
+      "label": "RecordCRUDService",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "record_crud_service_recordcrudservice_listrecords",
+      "label": ".listRecords()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "record_crud_service_recordcrudservice_getrecordbyid",
+      "label": ".getRecordById()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "record_crud_service_recordcrudservice_getrecordsbytask",
+      "label": ".getRecordsByTask()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "record_crud_service_recordcrudservice_getrecordsbydate",
+      "label": ".getRecordsByDate()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "record_crud_service_recordcrudservice_createrecordinternal",
+      "label": ".createRecordInternal()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L43"
+    },
+    {
+      "id": "record_crud_service_recordcrudservice_saverecord",
+      "label": ".saveRecord()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L78"
+    },
+    {
+      "id": "record_crud_service_recordcrudservice_deleterecordbyid",
+      "label": ".deleteRecordById()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L82"
+    },
+    {
+      "id": "record_crud_service_recordcrudservice_getrecordbyidraw",
+      "label": ".getRecordByIdRaw()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L86"
+    },
+    {
+      "id": "record_crud_service_recordcrudservice_getrecordsbytaskid",
+      "label": ".getRecordsByTaskId()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L97"
+    },
+    {
+      "id": "record_crud_service_recordcrudservice_getrecordwithtask",
+      "label": ".getRecordWithTask()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L101"
+    },
+    {
+      "id": "record_crud_service_recordcrudservice_serializerecord",
+      "label": ".serializeRecord()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L119"
+    },
+    {
+      "id": "record_event_service",
+      "label": "record-event.service.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "record_event_service_recordeventservice",
+      "label": "RecordEventService",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "record_event_service_recordeventservice_logrecordcreated",
+      "label": ".logRecordCreated()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "record_event_service_recordeventservice_logrecordupdated",
+      "label": ".logRecordUpdated()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "record_event_service_recordeventservice_logrecorddeleted",
+      "label": ".logRecordDeleted()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L37"
+    },
+    {
+      "id": "record_event_service_recordeventservice_checkachievements",
+      "label": ".checkAchievements()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L53"
+    },
+    {
+      "id": "record_event_service_recordeventservice_handlerecordcreated",
+      "label": ".handleRecordCreated()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L57"
+    },
+    {
+      "id": "record_event_service_recordeventservice_handlerecordupdated",
+      "label": ".handleRecordUpdated()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L67"
+    },
+    {
+      "id": "record_event_service_recordeventservice_handlerecorddeleted",
+      "label": ".handleRecordDeleted()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L77"
+    },
+    {
+      "id": "record_points_service",
+      "label": "record-points.service.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "record_points_service_recordpointsservice",
+      "label": "RecordPointsService",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "record_points_service_recordpointsservice_computerecordpoints",
+      "label": ".computeRecordPoints()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "record_points_service_recordpointsservice_recomputetaskpoints",
+      "label": ".recomputeTaskPoints()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "record_points_service_recordpointsservice_updateuserpoints",
+      "label": ".updateUserPoints()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L56"
+    },
+    {
+      "id": "record_points_service_recordpointsservice_getuserpoints",
+      "label": ".getUserPoints()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L79"
+    },
+    {
+      "id": "record_points_service_recordpointsservice_getrecordspointssum",
+      "label": ".getRecordsPointsSum()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L88"
+    },
+    {
+      "id": "record_service",
+      "label": "record.service.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "record_service_recordservice",
+      "label": "RecordService",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "record_service_recordservice_listrecords",
+      "label": ".listRecords()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "record_service_recordservice_getrecordbyid",
+      "label": ".getRecordById()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L30"
+    },
+    {
+      "id": "record_service_recordservice_getrecordsbytask",
+      "label": ".getRecordsByTask()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L34"
+    },
+    {
+      "id": "record_service_recordservice_getrecordsbydate",
+      "label": ".getRecordsByDate()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L38"
+    },
+    {
+      "id": "record_service_recordservice_createrecord",
+      "label": ".createRecord()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "record_service_recordservice_updaterecord",
+      "label": ".updateRecord()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L83"
+    },
+    {
+      "id": "record_service_recordservice_deleterecord",
+      "label": ".deleteRecord()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L132"
+    },
+    {
+      "id": "sync_service",
+      "label": "sync.service.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "sync_service_getclienttaskid",
+      "label": "getClientTaskId()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "sync_service_getclientrecordtaskid",
+      "label": "getClientRecordTaskId()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "sync_service_getrecorddate",
+      "label": "getRecordDate()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "sync_service_serializerecord",
+      "label": "serializeRecord()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "sync_service_syncservice",
+      "label": "SyncService",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "sync_service_syncservice_download",
+      "label": ".download()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "sync_service_syncservice_upload",
+      "label": ".upload()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L96"
+    },
+    {
+      "id": "sync_service_syncservice_merge",
+      "label": ".merge()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L225"
+    },
+    {
+      "id": "task_crud_service",
+      "label": "task-crud.service.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "task_crud_service_taskcrudservice",
+      "label": "TaskCRUDService",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "task_crud_service_taskcrudservice_createtask",
+      "label": ".createTask()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "task_crud_service_taskcrudservice_updatetask",
+      "label": ".updateTask()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "task_crud_service_taskcrudservice_deletetask",
+      "label": ".deleteTask()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L84"
+    },
+    {
+      "id": "task_crud_service_taskcrudservice_gettaskbyidraw",
+      "label": ".getTaskByIdRaw()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L122"
+    },
+    {
+      "id": "task_crud_service_taskcrudservice_serializetask",
+      "label": ".serializeTask()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L133"
+    },
+    {
+      "id": "task_query_service",
+      "label": "task-query.service.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "task_query_service_taskqueryservice",
+      "label": "TaskQueryService",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "task_query_service_taskqueryservice_listtasks",
+      "label": ".listTasks()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "task_query_service_taskqueryservice_gettaskbyid",
+      "label": ".getTaskById()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L59"
+    },
+    {
+      "id": "task_query_service_taskqueryservice_gettaskdates",
+      "label": ".getTaskDates()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L70"
+    },
+    {
+      "id": "task_query_service_taskqueryservice_gettasksbycategory",
+      "label": ".getTasksByCategory()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L84"
+    },
+    {
+      "id": "task_query_service_taskqueryservice_getactivetasks",
+      "label": ".getActiveTasks()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L89"
+    },
+    {
+      "id": "task_query_service_taskqueryservice_getcompletedtasks",
+      "label": ".getCompletedTasks()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L94"
+    },
+    {
+      "id": "task_query_service_taskqueryservice_searchtasks",
+      "label": ".searchTasks()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L99"
+    },
+    {
+      "id": "task_query_service_taskqueryservice_serializetask",
+      "label": ".serializeTask()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L112"
+    },
+    {
+      "id": "task_service",
+      "label": "task.service.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "task_service_taskservice",
+      "label": "TaskService",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "task_service_taskservice_listtasks",
+      "label": ".listTasks()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "task_service_taskservice_gettaskbyid",
+      "label": ".getTaskById()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L36"
+    },
+    {
+      "id": "task_service_taskservice_createtask",
+      "label": ".createTask()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "task_service_taskservice_updatetask",
+      "label": ".updateTask()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L45"
+    },
+    {
+      "id": "task_service_taskservice_deletetask",
+      "label": ".deleteTask()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "task_service_taskservice_gettaskdates",
+      "label": ".getTaskDates()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L63"
+    },
+    {
+      "id": "task_service_taskservice_getactivetasks",
+      "label": ".getActiveTasks()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L69"
+    },
+    {
+      "id": "task_service_taskservice_getcompletedtasks",
+      "label": ".getCompletedTasks()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L73"
+    },
+    {
+      "id": "task_service_taskservice_searchtasks",
+      "label": ".searchTasks()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L77"
+    },
+    {
+      "id": "user_service",
+      "label": "user.service.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "user_service_userservice",
+      "label": "UserService",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "user_service_userservice_getme",
+      "label": ".getMe()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "user_service_userservice_updateprofile",
+      "label": ".updateProfile()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "user_service_userservice_updatesettings",
+      "label": ".updateSettings()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "user_service_userservice_getstats",
+      "label": ".getStats()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L58"
+    },
+    {
+      "id": "bcryptjs_d",
+      "label": "bcryptjs.d.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\types\\bcryptjs.d.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "supertest_d",
+      "label": "supertest.d.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\types\\supertest.d.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "date",
+      "label": "date.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\utils\\date.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "date_formatdate",
+      "label": "formatDate()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\utils\\date.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "date_parseymdtodate",
+      "label": "parseYMDToDate()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\utils\\date.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "date_getearliesthybridconditionmetdate",
+      "label": "getEarliestHybridConditionMetDate()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\utils\\date.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "date_gettaskdates",
+      "label": "getTaskDates()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\utils\\date.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "jwt",
+      "label": "jwt.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\utils\\jwt.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "jwt_parseexpiresintoseconds",
+      "label": "parseExpiresInToSeconds()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\utils\\jwt.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "jwt_signaccesstoken",
+      "label": "signAccessToken()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\utils\\jwt.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "jwt_verifytoken",
+      "label": "verifyToken()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\utils\\jwt.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "response",
+      "label": "response.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\utils\\response.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "response_success",
+      "label": "success()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\utils\\response.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "response_error",
+      "label": "error()",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\utils\\response.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "auth_validator",
+      "label": "auth.validator.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\validators\\auth.validator.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "record_validator",
+      "label": "record.validator.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\validators\\record.validator.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "sync_validator",
+      "label": "sync.validator.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\validators\\sync.validator.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "task_validator",
+      "label": "task.validator.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\validators\\task.validator.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "user_validator",
+      "label": "user.validator.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\src\\validators\\user.validator.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "auth_flow_test",
+      "label": "auth-flow.test.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\tests\\integration\\auth-flow.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "date_test",
+      "label": "date.test.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\tests\\unit\\date.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "points_test",
+      "label": "points.test.ts",
+      "file_type": "code",
+      "source_file": "vigaplanner-server\\tests\\unit\\points.test.ts",
+      "source_location": "L1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "run_graphify_update",
+      "target": "json",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "run_graphify_update.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "run_graphify_update",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "run_graphify_update.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "run_graphify_update",
+      "target": "graphify_detect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "run_graphify_update.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "run_graphify_update",
+      "target": "graphify_extract",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "run_graphify_update.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "run_graphify_update",
+      "target": "graphify_build",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "run_graphify_update.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "run_graphify_update",
+      "target": "graphify_cluster",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "run_graphify_update.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "run_graphify_update",
+      "target": "graphify_analyze",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "run_graphify_update.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "run_graphify_update",
+      "target": "graphify_report",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "run_graphify_update.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "run_graphify_update",
+      "target": "graphify_export",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "run_graphify_update.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "vite_config",
+      "target": "vite",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vite.config.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "vite_config",
+      "target": "plugin_vue",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vite.config.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "vite_config",
+      "target": "node_url",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vite.config.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "main",
+      "target": "vue",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "main",
+      "target": "stores",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "main",
+      "target": "router",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "main",
+      "target": "app_vue",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "main",
+      "target": "index_css",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "auth",
+      "target": "request",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\api\\auth.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "auth",
+      "target": "api",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\api\\auth.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "auth",
+      "target": "api",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\api\\auth.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "request",
+      "target": "axios",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\api\\request.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "request",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\api\\request.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "request",
+      "target": "router",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\api\\request.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "request",
+      "target": "request_subscribetokenrefresh",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\api\\request.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "request",
+      "target": "request_ontokenrefreshed",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\api\\request.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "index",
+      "target": "vue_router",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\router\\index.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "index",
+      "target": "user",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\router\\index.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "auth",
+      "target": "pinia",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\auth.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "auth",
+      "target": "vue",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\auth.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "auth",
+      "target": "api",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\auth.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "auth",
+      "target": "api",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\auth.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "auth",
+      "target": "router",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\auth.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "index",
+      "target": "pinia",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\index.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "log",
+      "target": "pinia",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\log.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "log",
+      "target": "vue",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\log.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "log",
+      "target": "types",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\log.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "log",
+      "target": "storage",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\log.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "log",
+      "target": "uuid",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\log.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "log",
+      "target": "date",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\log.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "log",
+      "target": "migration",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\log.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "settings",
+      "target": "pinia",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\settings.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "settings",
+      "target": "vue",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\settings.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "settings",
+      "target": "types",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\settings.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "settings",
+      "target": "storage",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\settings.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "stats",
+      "target": "pinia",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\stats.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "stats",
+      "target": "vue",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\stats.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "stats",
+      "target": "task",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\stats.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "stats",
+      "target": "log",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\stats.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "stats",
+      "target": "date",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\stats.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "stats",
+      "target": "dayjs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\stats.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "task",
+      "target": "pinia",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\task.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "task",
+      "target": "vue",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\task.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "task",
+      "target": "types",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\task.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "task",
+      "target": "api",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\task.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "task",
+      "target": "date",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\task.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "task",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\task.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "task",
+      "target": "user",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\task.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "user",
+      "target": "pinia",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\user.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "user",
+      "target": "vue",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\user.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "user",
+      "target": "types",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\user.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "user",
+      "target": "api",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\user.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "user",
+      "target": "points",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\user.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "user",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\stores\\user.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "dayjs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_formatdate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_formatdatetime",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_istoday",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_isyesterday",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_istomorrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_isfuture",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_ispast",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_issameday",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_getdaysdifference",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_adddays",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_startofday",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_endofday",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_getweekdays",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_getmonthdays",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\date.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "export",
+      "target": "types",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\export.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "export",
+      "target": "storage",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\export.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "export",
+      "target": "export_exportalldata",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\export.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "import",
+      "target": "export",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\import.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "import",
+      "target": "storage",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\import.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "import",
+      "target": "import_importalldata",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\import.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "migration",
+      "target": "types",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\migration.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "migration",
+      "target": "uuid",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\migration.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "migration",
+      "target": "migration_migrateentry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\migration.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "migration",
+      "target": "migration_migratelog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\migration.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "migration",
+      "target": "migration_migratelogs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\migration.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "points",
+      "target": "points_calculatepoints",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\points.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "points",
+      "target": "points_getlevelbypoints",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\points.ts",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "points",
+      "target": "points_getpointstonextlevel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\points.ts",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "points",
+      "target": "points_getprogresstonextlevel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\points.ts",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "points_getpointstonextlevel",
+      "target": "points_getlevelbypoints",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\points.ts",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "points_getprogresstonextlevel",
+      "target": "points_getlevelbypoints",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\points.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "storage",
+      "target": "storage_getstorage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\storage.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "storage",
+      "target": "storage_setstorage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\storage.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "storage",
+      "target": "storage_removestorage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\storage.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "storage",
+      "target": "storage_clearstorage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\storage.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "uuid",
+      "target": "uuid_generateuuid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils\\uuid.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "init_admin",
+      "target": "init_admin_initadmin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\scripts\\init-admin.js",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "init_admin",
+      "target": "database",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\scripts\\init-admin.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "init_admin",
+      "target": "config",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\scripts\\init-admin.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "init_admin",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\scripts\\init-admin.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "init_admin",
+      "target": "password",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\scripts\\init-admin.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "init_admin",
+      "target": "init_admin_initadmin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\scripts\\init-admin.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "koa",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\app.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "koa_bodyparser",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\app.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "koa2_cors",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\app.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "config",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\app.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "logger",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\app.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "errorhandler",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\app.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "ratelimiter",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\app.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "routes",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\app.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "app_createapp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\app.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "server",
+      "target": "app",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\server.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "server",
+      "target": "database",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\server.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "server",
+      "target": "config",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\server.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "server",
+      "target": "server_bootstrap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\server.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "database",
+      "target": "mongoose",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\config\\database.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "database",
+      "target": "index",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\config\\database.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "database",
+      "target": "database_connectdatabase",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\config\\database.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "index",
+      "target": "dotenv",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\config\\index.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_controller",
+      "target": "koa",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\achievement.controller.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_controller",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\achievement.controller.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_controller",
+      "target": "achievement_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\achievement.controller.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_controller",
+      "target": "response",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\achievement.controller.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_controller",
+      "target": "achievement_controller_achievementcontroller",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\achievement.controller.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_controller_achievementcontroller",
+      "target": "achievement_controller_achievementcontroller_list",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\achievement.controller.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_controller_achievementcontroller",
+      "target": "achievement_controller_achievementcontroller_types",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\achievement.controller.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_controller",
+      "target": "koa",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_controller",
+      "target": "auth_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_controller",
+      "target": "response",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_controller",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_controller",
+      "target": "auth_controller_touserresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_controller",
+      "target": "auth_controller_authcontroller",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_controller_authcontroller",
+      "target": "auth_controller_authcontroller_login",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_controller_authcontroller",
+      "target": "auth_controller_authcontroller_autologin",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_controller_authcontroller",
+      "target": "auth_controller_authcontroller_refresh",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_controller_authcontroller",
+      "target": "auth_controller_authcontroller_changepassword",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_controller_authcontroller",
+      "target": "auth_controller_authcontroller_logout",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_controller_authcontroller_login",
+      "target": "auth_controller_touserresponse",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_controller_authcontroller_autologin",
+      "target": "auth_controller_touserresponse",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\auth.controller.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "record_controller",
+      "target": "koa",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "record_controller",
+      "target": "record_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "record_controller",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "record_controller",
+      "target": "response",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "record_controller",
+      "target": "record_controller_recordcontroller",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "record_controller_recordcontroller",
+      "target": "record_controller_recordcontroller_list",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "record_controller_recordcontroller",
+      "target": "record_controller_recordcontroller_getone",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "record_controller_recordcontroller",
+      "target": "record_controller_recordcontroller_create",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "record_controller_recordcontroller",
+      "target": "record_controller_recordcontroller_update",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "record_controller_recordcontroller",
+      "target": "record_controller_recordcontroller_deleteone",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "record_controller_recordcontroller",
+      "target": "record_controller_recordcontroller_bytask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "record_controller_recordcontroller",
+      "target": "record_controller_recordcontroller_bydate",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\record.controller.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_controller",
+      "target": "koa",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\sync.controller.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_controller",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\sync.controller.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_controller",
+      "target": "sync_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\sync.controller.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_controller",
+      "target": "response",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\sync.controller.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_controller",
+      "target": "sync_controller_synccontroller",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\sync.controller.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_controller_synccontroller",
+      "target": "sync_controller_synccontroller_download",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\sync.controller.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_controller_synccontroller",
+      "target": "sync_controller_synccontroller_upload",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\sync.controller.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_controller_synccontroller",
+      "target": "sync_controller_synccontroller_merge",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\sync.controller.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "task_controller",
+      "target": "koa",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "task_controller",
+      "target": "task_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "task_controller",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "task_controller",
+      "target": "response",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "task_controller",
+      "target": "task_controller_taskcontroller",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "task_controller_taskcontroller",
+      "target": "task_controller_taskcontroller_list",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "task_controller_taskcontroller",
+      "target": "task_controller_taskcontroller_getone",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "task_controller_taskcontroller",
+      "target": "task_controller_taskcontroller_create",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "task_controller_taskcontroller",
+      "target": "task_controller_taskcontroller_update",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "task_controller_taskcontroller",
+      "target": "task_controller_taskcontroller_deleteone",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "task_controller_taskcontroller",
+      "target": "task_controller_taskcontroller_getdates",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\task.controller.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller",
+      "target": "koa",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller",
+      "target": "user_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller",
+      "target": "response",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller",
+      "target": "user_controller_touserresponse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller",
+      "target": "user_controller_usercontroller",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller_usercontroller",
+      "target": "user_controller_usercontroller_me",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller_usercontroller",
+      "target": "user_controller_usercontroller_updateme",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller_usercontroller",
+      "target": "user_controller_usercontroller_updatesettings",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller_usercontroller",
+      "target": "user_controller_usercontroller_stats",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller_usercontroller",
+      "target": "user_controller_usercontroller_achievements",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller_usercontroller_me",
+      "target": "user_controller_touserresponse",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "user_controller_usercontroller_updateme",
+      "target": "user_controller_touserresponse",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\controllers\\user.controller.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "auth",
+      "target": "koa",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\auth.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "auth",
+      "target": "jwt",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\auth.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "auth",
+      "target": "jsonwebtoken",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\auth.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "auth",
+      "target": "auth_authmiddleware",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\auth.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "errorhandler",
+      "target": "koa",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\errorHandler.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "errorhandler",
+      "target": "logger",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\errorHandler.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "errorhandler",
+      "target": "errorhandler_errorhandler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\errorHandler.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "logger",
+      "target": "koa",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\logger.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "logger",
+      "target": "winston",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\logger.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "logger",
+      "target": "config",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\logger.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "logger",
+      "target": "logger_requestlogger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\logger.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "ratelimiter",
+      "target": "koa",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\rateLimiter.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "ratelimiter",
+      "target": "config",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\rateLimiter.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "ratelimiter",
+      "target": "ratelimiter_ratelimiter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\rateLimiter.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "validator",
+      "target": "koa",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\validator.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "validator",
+      "target": "joi",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\validator.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "validator",
+      "target": "validator_validate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\middlewares\\validator.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement",
+      "target": "mongoose",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\models\\Achievement.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "log",
+      "target": "mongoose",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\models\\Log.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "record",
+      "target": "mongoose",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\models\\Record.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "task",
+      "target": "mongoose",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\models\\Task.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "user",
+      "target": "mongoose",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\models\\User.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_routes",
+      "target": "router",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\achievement.routes.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_routes",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\achievement.routes.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_routes",
+      "target": "achievement_controller",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\achievement.routes.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_routes",
+      "target": "router",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\auth.routes.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_routes",
+      "target": "auth_controller",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\auth.routes.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_routes",
+      "target": "validator",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\auth.routes.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_routes",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\auth.routes.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_routes",
+      "target": "auth_validator",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\auth.routes.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "index",
+      "target": "router",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\index.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "index",
+      "target": "auth_routes",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\index.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "index",
+      "target": "user_routes",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\index.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "index",
+      "target": "task_routes",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\index.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "index",
+      "target": "record_routes",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\index.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "index",
+      "target": "achievement_routes",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\index.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "index",
+      "target": "sync_routes",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\index.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "record_routes",
+      "target": "router",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\record.routes.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "record_routes",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\record.routes.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "record_routes",
+      "target": "validator",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\record.routes.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "record_routes",
+      "target": "record_validator",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\record.routes.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "record_routes",
+      "target": "record_controller",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\record.routes.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_routes",
+      "target": "router",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\sync.routes.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_routes",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\sync.routes.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_routes",
+      "target": "validator",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\sync.routes.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_routes",
+      "target": "sync_validator",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\sync.routes.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_routes",
+      "target": "sync_controller",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\sync.routes.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "task_routes",
+      "target": "router",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\task.routes.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "task_routes",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\task.routes.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "task_routes",
+      "target": "validator",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\task.routes.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "task_routes",
+      "target": "task_controller",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\task.routes.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "task_routes",
+      "target": "task_validator",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\task.routes.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "user_routes",
+      "target": "router",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\user.routes.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "user_routes",
+      "target": "user_controller",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\user.routes.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "user_routes",
+      "target": "auth",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\user.routes.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "user_routes",
+      "target": "validator",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\user.routes.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "user_routes",
+      "target": "user_validator",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\routes\\user.routes.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service",
+      "target": "date",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service",
+      "target": "points_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service",
+      "target": "achievement_service_parseymd",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service",
+      "target": "achievement_service_subtractdays",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service",
+      "target": "achievement_service_adddays",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service",
+      "target": "achievement_service_daysinmonth",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service",
+      "target": "achievement_service_getuserstreakdays",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service",
+      "target": "achievement_service_getusermonthcompletionrate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service",
+      "target": "achievement_service_achievementservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service_achievementservice",
+      "target": "achievement_service_achievementservice_listtypes",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service_achievementservice",
+      "target": "achievement_service_achievementservice_listuserachievements",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service_achievementservice",
+      "target": "achievement_service_achievementservice_checkandawardachievements",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service_getuserstreakdays",
+      "target": "achievement_service_parseymd",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service_getuserstreakdays",
+      "target": "achievement_service_subtractdays",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service_achievementservice_checkandawardachievements",
+      "target": "achievement_service_getuserstreakdays",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "achievement_service_achievementservice_checkandawardachievements",
+      "target": "achievement_service_getusermonthcompletionrate",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\achievement.service.ts",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service",
+      "target": "password",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service",
+      "target": "jwt",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service",
+      "target": "config",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service",
+      "target": "auth_service_authservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service_authservice",
+      "target": "auth_service_authservice_login",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service_authservice",
+      "target": "auth_service_authservice_autologin",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service_authservice",
+      "target": "auth_service_authservice_refresh",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service_authservice",
+      "target": "auth_service_authservice_changepassword",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service_authservice",
+      "target": "auth_service_authservice_logout",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\auth.service.ts",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "log_service",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\log.service.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "log_service",
+      "target": "log_service_addlog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\log.service.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service",
+      "target": "task",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service",
+      "target": "record",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service",
+      "target": "date",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service",
+      "target": "points_service_getlevelbypoints",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service",
+      "target": "points_service_getpointstonextlevel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service",
+      "target": "points_service_getprogresstonextlevel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service",
+      "target": "points_service_getscoreratio",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service",
+      "target": "points_service_computerecordpoints",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service",
+      "target": "points_service_recomputetaskpointsandupdateuser",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service_getpointstonextlevel",
+      "target": "points_service_getlevelbypoints",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service_getprogresstonextlevel",
+      "target": "points_service_getlevelbypoints",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service_computerecordpoints",
+      "target": "points_service_getscoreratio",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service_recomputetaskpointsandupdateuser",
+      "target": "points_service_computerecordpoints",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "points_service_recomputetaskpointsandupdateuser",
+      "target": "points_service_getlevelbypoints",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\points.service.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service",
+      "target": "record",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service",
+      "target": "task",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service",
+      "target": "record_crud_service_recordcrudservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service_recordcrudservice",
+      "target": "record_crud_service_recordcrudservice_listrecords",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service_recordcrudservice",
+      "target": "record_crud_service_recordcrudservice_getrecordbyid",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service_recordcrudservice",
+      "target": "record_crud_service_recordcrudservice_getrecordsbytask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service_recordcrudservice",
+      "target": "record_crud_service_recordcrudservice_getrecordsbydate",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service_recordcrudservice",
+      "target": "record_crud_service_recordcrudservice_createrecordinternal",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service_recordcrudservice",
+      "target": "record_crud_service_recordcrudservice_saverecord",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service_recordcrudservice",
+      "target": "record_crud_service_recordcrudservice_deleterecordbyid",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service_recordcrudservice",
+      "target": "record_crud_service_recordcrudservice_getrecordbyidraw",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service_recordcrudservice",
+      "target": "record_crud_service_recordcrudservice_getrecordsbytaskid",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service_recordcrudservice",
+      "target": "record_crud_service_recordcrudservice_getrecordwithtask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service_recordcrudservice",
+      "target": "record_crud_service_recordcrudservice_serializerecord",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "record_crud_service_recordcrudservice_getrecordbyid",
+      "target": "record_crud_service_recordcrudservice_serializerecord",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-crud.service.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service",
+      "target": "log_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service",
+      "target": "achievement_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service",
+      "target": "record_event_service_recordeventservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service_recordeventservice",
+      "target": "record_event_service_recordeventservice_logrecordcreated",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service_recordeventservice",
+      "target": "record_event_service_recordeventservice_logrecordupdated",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service_recordeventservice",
+      "target": "record_event_service_recordeventservice_logrecorddeleted",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service_recordeventservice",
+      "target": "record_event_service_recordeventservice_checkachievements",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service_recordeventservice",
+      "target": "record_event_service_recordeventservice_handlerecordcreated",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service_recordeventservice",
+      "target": "record_event_service_recordeventservice_handlerecordupdated",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service_recordeventservice",
+      "target": "record_event_service_recordeventservice_handlerecorddeleted",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service_recordeventservice_handlerecordcreated",
+      "target": "record_event_service_recordeventservice_logrecordcreated",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service_recordeventservice_handlerecordcreated",
+      "target": "record_event_service_recordeventservice_checkachievements",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service_recordeventservice_handlerecordupdated",
+      "target": "record_event_service_recordeventservice_logrecordupdated",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service_recordeventservice_handlerecordupdated",
+      "target": "record_event_service_recordeventservice_checkachievements",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service_recordeventservice_handlerecorddeleted",
+      "target": "record_event_service_recordeventservice_logrecorddeleted",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "record_event_service_recordeventservice_handlerecorddeleted",
+      "target": "record_event_service_recordeventservice_checkachievements",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-event.service.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "record_points_service",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "record_points_service",
+      "target": "points_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "record_points_service",
+      "target": "record_points_service_recordpointsservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "record_points_service_recordpointsservice",
+      "target": "record_points_service_recordpointsservice_computerecordpoints",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "record_points_service_recordpointsservice",
+      "target": "record_points_service_recordpointsservice_recomputetaskpoints",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "record_points_service_recordpointsservice",
+      "target": "record_points_service_recordpointsservice_updateuserpoints",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "record_points_service_recordpointsservice",
+      "target": "record_points_service_recordpointsservice_getuserpoints",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "record_points_service_recordpointsservice",
+      "target": "record_points_service_recordpointsservice_getrecordspointssum",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record-points.service.ts",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service",
+      "target": "record",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service",
+      "target": "record_crud_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service",
+      "target": "record_points_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service",
+      "target": "record_event_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service",
+      "target": "points_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service",
+      "target": "record_service_recordservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service_recordservice",
+      "target": "record_service_recordservice_listrecords",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service_recordservice",
+      "target": "record_service_recordservice_getrecordbyid",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service_recordservice",
+      "target": "record_service_recordservice_getrecordsbytask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service_recordservice",
+      "target": "record_service_recordservice_getrecordsbydate",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service_recordservice",
+      "target": "record_service_recordservice_createrecord",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service_recordservice",
+      "target": "record_service_recordservice_updaterecord",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service_recordservice",
+      "target": "record_service_recordservice_deleterecord",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "record_service_recordservice_createrecord",
+      "target": "record_service_recordservice_getrecordbyid",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\record.service.ts",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service",
+      "target": "mongoose",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service",
+      "target": "date",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service",
+      "target": "achievement_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service",
+      "target": "points_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service",
+      "target": "sync_service_getclienttaskid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service",
+      "target": "sync_service_getclientrecordtaskid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service",
+      "target": "sync_service_getrecorddate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service",
+      "target": "sync_service_serializerecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service",
+      "target": "sync_service_syncservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service_syncservice",
+      "target": "sync_service_syncservice_download",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service_syncservice",
+      "target": "sync_service_syncservice_upload",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service_syncservice",
+      "target": "sync_service_syncservice_merge",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L225",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service_syncservice_upload",
+      "target": "sync_service_getclienttaskid",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service_syncservice_upload",
+      "target": "sync_service_getclientrecordtaskid",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service_syncservice_upload",
+      "target": "sync_service_getrecorddate",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L161",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_service_syncservice_merge",
+      "target": "sync_service_syncservice_upload",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\sync.service.ts",
+      "source_location": "L227",
+      "weight": 1.0
+    },
+    {
+      "source": "task_crud_service",
+      "target": "task",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "task_crud_service",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "task_crud_service",
+      "target": "points_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "task_crud_service",
+      "target": "log_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "task_crud_service",
+      "target": "task_crud_service_taskcrudservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "task_crud_service_taskcrudservice",
+      "target": "task_crud_service_taskcrudservice_createtask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "task_crud_service_taskcrudservice",
+      "target": "task_crud_service_taskcrudservice_updatetask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "task_crud_service_taskcrudservice",
+      "target": "task_crud_service_taskcrudservice_deletetask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "task_crud_service_taskcrudservice",
+      "target": "task_crud_service_taskcrudservice_gettaskbyidraw",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "task_crud_service_taskcrudservice",
+      "target": "task_crud_service_taskcrudservice_serializetask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-crud.service.ts",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "task_query_service",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "task_query_service",
+      "target": "date",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "task_query_service",
+      "target": "task_query_service_taskqueryservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "task_query_service_taskqueryservice",
+      "target": "task_query_service_taskqueryservice_listtasks",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "task_query_service_taskqueryservice",
+      "target": "task_query_service_taskqueryservice_gettaskbyid",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "task_query_service_taskqueryservice",
+      "target": "task_query_service_taskqueryservice_gettaskdates",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "task_query_service_taskqueryservice",
+      "target": "task_query_service_taskqueryservice_gettasksbycategory",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "task_query_service_taskqueryservice",
+      "target": "task_query_service_taskqueryservice_getactivetasks",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "task_query_service_taskqueryservice",
+      "target": "task_query_service_taskqueryservice_getcompletedtasks",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "task_query_service_taskqueryservice",
+      "target": "task_query_service_taskqueryservice_searchtasks",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "task_query_service_taskqueryservice",
+      "target": "task_query_service_taskqueryservice_serializetask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "task_query_service_taskqueryservice_gettaskbyid",
+      "target": "task_query_service_taskqueryservice_serializetask",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task-query.service.ts",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service",
+      "target": "date",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service",
+      "target": "task_crud_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service",
+      "target": "task_query_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service",
+      "target": "task_service_taskservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service_taskservice",
+      "target": "task_service_taskservice_listtasks",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service_taskservice",
+      "target": "task_service_taskservice_gettaskbyid",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service_taskservice",
+      "target": "task_service_taskservice_createtask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service_taskservice",
+      "target": "task_service_taskservice_updatetask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service_taskservice",
+      "target": "task_service_taskservice_deletetask",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service_taskservice",
+      "target": "task_service_taskservice_gettaskdates",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service_taskservice",
+      "target": "task_service_taskservice_getactivetasks",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service_taskservice",
+      "target": "task_service_taskservice_getcompletedtasks",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "task_service_taskservice",
+      "target": "task_service_taskservice_searchtasks",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\task.service.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "user_service",
+      "target": "models",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "user_service",
+      "target": "date",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "user_service",
+      "target": "points_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "user_service",
+      "target": "user_service_userservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "user_service_userservice",
+      "target": "user_service_userservice_getme",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "user_service_userservice",
+      "target": "user_service_userservice_updateprofile",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "user_service_userservice",
+      "target": "user_service_userservice_updatesettings",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "user_service_userservice",
+      "target": "user_service_userservice_getstats",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\services\\user.service.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "task",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\date.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "record",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\date.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_formatdate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\date.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_parseymdtodate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\date.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_getearliesthybridconditionmetdate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\date.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "date",
+      "target": "date_gettaskdates",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\date.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "date_gettaskdates",
+      "target": "date_getearliesthybridconditionmetdate",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\date.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "date_gettaskdates",
+      "target": "date_formatdate",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\date.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "jwt",
+      "target": "jsonwebtoken",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\jwt.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "jwt",
+      "target": "config",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\jwt.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "jwt",
+      "target": "user",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\jwt.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "jwt",
+      "target": "jwt_parseexpiresintoseconds",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\jwt.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "jwt",
+      "target": "jwt_signaccesstoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\jwt.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "jwt",
+      "target": "jwt_verifytoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\jwt.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "jwt_signaccesstoken",
+      "target": "jwt_parseexpiresintoseconds",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\jwt.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "response",
+      "target": "koa",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\response.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "response",
+      "target": "response_success",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\response.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "response",
+      "target": "response_error",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\utils\\response.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_validator",
+      "target": "joi",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\validators\\auth.validator.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "record_validator",
+      "target": "joi",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\validators\\record.validator.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "sync_validator",
+      "target": "joi",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\validators\\sync.validator.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "task_validator",
+      "target": "joi",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\validators\\task.validator.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "user_validator",
+      "target": "joi",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\src\\validators\\user.validator.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_flow_test",
+      "target": "supertest",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\tests\\integration\\auth-flow.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_flow_test",
+      "target": "mongodb_memory_server",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\tests\\integration\\auth-flow.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "auth_flow_test",
+      "target": "date",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\tests\\integration\\auth-flow.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "date_test",
+      "target": "date",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\tests\\unit\\date.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "points_test",
+      "target": "points_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "vigaplanner-server\\tests\\unit\\points.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

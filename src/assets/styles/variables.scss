@@ -1,0 +1,80 @@
+// 樱花色板
+$sakura-light: #f8b4be;
+$sakura: #eb6b7f;
+$sakura-dark: #b73d52;
+
+// 抹茶色板
+$matcha-light: #a8d194;
+$matcha: #5f9e45;
+$matcha-dark: #3d662e;
+
+// 靛蓝色板
+$ai-light: #8fb4d6;
+$ai: #3c70a6;
+$ai-dark: #28476e;
+
+// 麻灰色板
+$kinari-light: #f5ead4;
+$kinari: #e5cb9e;
+$kinari-dark: #a07746;
+
+// 基础颜色
+$white: #ffffff;
+$black: #333333;
+$gray-100: #f8f9fa;
+$gray-200: #e9ecef;
+$gray-300: #dee2e6;
+$gray-400: #ced4da;
+$gray-500: #adb5bd;
+$gray-600: #6c757d;
+$gray-700: #495057;
+$gray-800: #343a40;
+$gray-900: #212529;
+
+// 主题色
+$primary: $sakura;
+$primary-light: $sakura-light;
+$primary-dark: $sakura-dark;
+
+// 成功、警告、危险色
+$success: $matcha;
+$warning: $kinari;
+$danger: #dc3545;
+
+// 字体
+$font-family: 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+$font-size-xs: 10px;
+$font-size-sm: 12px;
+$font-size-base: 14px;
+$font-size-lg: 16px;
+$font-size-xl: 20px;
+
+// 圆角
+$border-radius-sm: 8px;
+$border-radius: 16px;
+$border-radius-lg: 24px;
+
+// 阴影
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+$shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.12);
+
+// 间距
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// 过渡
+$transition-base: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+$transition-fast: all 0.15s ease;
+
+// 侧边栏宽度
+$sidebar-width: 200px;
+$sidebar-collapsed-width: 60px;
+
+// 动漫风格变量
+$sakura-gradient: linear-gradient(135deg, $sakura-light, $sakura);
+$glass-bg: rgba(255, 255, 255, 0.55);
+$glass-border: rgba(255, 255, 255, 0.6);

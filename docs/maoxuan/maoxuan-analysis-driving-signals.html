@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>毛选方法论分析：如何应对不打转向灯的车辆</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .header .subtitle {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section-title {
+            font-size: 22px;
+            color: #1e3c72;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .section-title::before {
+            content: "";
+            display: inline-block;
+            width: 8px;
+            height: 28px;
+            background: #667eea;
+            border-radius: 4px;
+        }
+        
+        .info-card {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .info-card h4 {
+            color: #1e3c72;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        .info-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .info-card li {
+            padding: 5px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .info-card li::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            border: 2px solid #667eea;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 25px 0;
+        }
+        
+        .highlight-box h4 {
+            color: #1e3c72;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        
+        .quote {
+            background: #1e3c72;
+            color: white;
+            padding: 20px 25px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-style: italic;
+            position: relative;
+        }
+        
+        .quote::before {
+            content: """;
+            font-size: 60px;
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            opacity: 0.3;
+            font-family: Georgia, serif;
+        }
+        
+        .quote .source {
+            text-align: right;
+            margin-top: 10px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        th {
+            background: #1e3c72;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        tr:last-child td {
+            border-bottom: none;
+        }
+        
+        tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+        
+        .route-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .route-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+        }
+        
+        .route-card h4 {
+            color: #1e3c72;
+            font-size: 18px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .route-card .route-number {
+            background: #667eea;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        
+        .route-card.primary {
+            border-color: #667eea;
+            background: linear-gradient(135deg, #667eea08 0%, #764ba208 100%);
+        }
+        
+        .route-card.primary .route-number {
+            background: #1e3c72;
+        }
+        
+        .checklist {
+            background: #f0f4ff;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+        
+        .checklist h5 {
+            color: #1e3c72;
+            margin-bottom: 15px;
+        }
+        
+        .checklist ol {
+            padding-left: 25px;
+        }
+        
+        .checklist li {
+            padding: 8px 0;
+            color: #444;
+        }
+        
+        .tag {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        
+        .tag.secondary {
+            background: #e0e0e0;
+            color: #666;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 30px 40px;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .method-label {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            margin: 5px 5px 5px 0;
+        }
+        
+        @media (max-width: 600px) {
+            .content {
+                padding: 20px;
+            }
+            
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚗 毛选方法论分析报告</h1>
+            <p class="subtitle">如何应对不打转向灯的车辆 —— 培养行人判断能力的结构化方案</p>
+        </div>
+        
+        <div class="content">
+            <!-- 问题背景 -->
+            <div class="section">
+                <h2 class="section-title">问题背景</h2>
+                <div class="info-card">
+                    <h4>📍 关键事件</h4>
+                    <ul>
+                        <li><strong>时间：</strong>今天</li>
+                        <li><strong>地点：</strong>学校内部道路</li>
+                        <li><strong>情境：</strong>预判车辆直行，实际左转，险些碰撞，弹跳躲开</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h4>🎯 你的目标</h4>
+                    <ul>
+                        <li>培养更好的判断能力</li>
+                        <li>效率优先（在保证安全的前提下）</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h4>⚠️ 约束条件</h4>
+                    <ul>
+                        <li>反应速度有限</li>
+                        <li>观察能力需要提升</li>
+                        <li>不能承担被撞的风险</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 问题分类 -->
+            <div class="section">
+                <h2 class="section-title">问题分类</h2>
+                <div style="margin-bottom: 20px;">
+                    <span class="method-label">主领域：学习成长与认知提升</span>
+                    <span class="method-label">次领域：自我管理与状态调整</span>
+                    <span class="method-label">复杂度：L2</span>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <span class="tag">调查研究</span>
+                    <span class="tag">主要矛盾</span>
+                    <span class="tag">阶段判断</span>
+                    <span class="tag">实践检验</span>
+                </div>
+            </div>
+
+            <!-- 调查研究 -->
+            <div class="section">
+                <h2 class="section-title">一、调查研究：你捕捉到了什么信号？</h2>
+                
+                <div class="quote">
+                    "没有调查，没有发言权。"
+                    <div class="source">—— 《反对本本主义》</div>
+                </div>
+
+                <p style="margin-bottom: 20px;">按照毛选的方法，先不要急着下结论，先把对象的真实处境看清楚。你今天其实已经捕捉到了一些重要信号：</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>信号类型</th>
+                            <th>你捕捉到的</th>
+                            <th>信号价值</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>车速</td>
+                            <td>很慢</td>
+                            <td>⭐⭐⭐ 高价值（暗示非常规动作）</td>
+                        </tr>
+                        <tr>
+                            <td>前车行为</td>
+                            <td>都左转</td>
+                            <td>⭐⭐⭐ 高价值（暗示路径约束）</td>
+                        </tr>
+                        <tr>
+                            <td>转向灯</td>
+                            <td>无</td>
+                            <td>⭐ 无价值（信息缺失）</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="highlight-box">
+                    <h4>💡 关键发现</h4>
+                    <p>你其实已经捕捉到了两个<strong>高价值信号</strong>（车速慢+前车左转），但<strong>没有给它们足够的权重</strong>。你可能过度依赖"转向灯"这一单一信号，而忽略了其他间接信号的价值。</p>
+                </div>
+
+                <div class="highlight-box">
+                    <h4>🔍 结构事实 vs 局部表象</h4>
+                    <p><strong>局部表象：</strong>"这辆车要直行还是左转？"</p>
+                    <p><strong>结构事实：</strong>"这辆车在犹豫/准备做非常规动作，我需要先确认安全再行动"</p>
+                    <p style="margin-top: 15px;">你当时的问题是试图<strong>预测具体方向</strong>，但更安全的问题是<strong>判断是否存在不确定性</strong>。</p>
+                </div>
+            </div>
+
+            <!-- 主要矛盾 -->
+            <div class="section">
+                <h2 class="section-title">二、主要矛盾：哪个问题最限制结果？</h2>
+                
+                <div class="quote">
+                    "研究任何过程，如果是存在着两个以上矛盾的复杂过程的话，就要用全力找出它的主要矛盾。捉住了这个主要矛盾，一切问题就迎刃而解了。"
+                    <div class="source">—— 《矛盾论》</div>
+                </div>
+
+                <p style="margin-bottom: 20px;">按照《矛盾论》的方法，列出你面临的几组冲突：</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>冲突类型</th>
+                            <th>具体表现</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>信息冲突</td>
+                            <td>你需要知道车辆动向 vs 司机不打灯导致信息缺失</td>
+                        </tr>
+                        <tr>
+                            <td>时间冲突</td>
+                            <td>你需要快速决策 vs 观察分析需要时间</td>
+                        </tr>
+                        <tr>
+                            <td>效率冲突</td>
+                            <td>你想快速通过 vs 你想确保安全</td>
+                        </tr>
+                        <tr>
+                            <td>认知冲突</td>
+                            <td>你依赖"转向灯"这一单一信号 vs 现实中存在多种间接信号</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="highlight-box">
+                    <h4>🎯 主要矛盾判断</h4>
+                    <p><strong>信息冲突是主要矛盾</strong>——司机不打灯导致的信息缺失，是当前最限制你安全通过的因素。</p>
+                    <p style="margin-top: 15px;"><strong>为什么？</strong></p>
+                    <ul style="margin-top: 10px; padding-left: 20px;">
+                        <li>如果时间充裕，你可以慢慢观察</li>
+                        <li>如果效率不重要，你可以等所有车走完</li>
+                        <li>如果你认知灵活，你可以用其他信号替代</li>
+                    </ul>
+                    <p style="margin-top: 15px;">但<strong>信息缺失</strong>是前置条件——没有信息，时间和认知都无从发挥。</p>
+                </div>
+
+                <div class="highlight-box">
+                    <h4>⚖️ 次要矛盾</h4>
+                    <ul style="padding-left: 20px;">
+                        <li>你的信号权重分配习惯（过度依赖转向灯）</li>
+                        <li>你的决策节奏（猜测后快速下结论，而非等待更多确认）</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 阶段判断 -->
+            <div class="section">
+                <h2 class="section-title">三、阶段判断：你现在处于什么阶段？</h2>
+                
+                <div class="quote">
+                    "战争的胜负，主要地决定于作战双方的军事、政治、经济、自然诸条件，这是没有问题的。然而不仅仅如此，还决定于作战双方主观指导的能力。"
+                    <div class="source">—— 《论持久战》</div>
+                </div>
+
+                <p style="margin-bottom: 20px;">按照《论持久战》的阶段思维，这不是一个"学会一招就解决"的问题，而是一个<strong>分阶段建立能力</strong>的过程：</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>阶段</th>
+                            <th>特征</th>
+                            <th>中心任务</th>
+                            <th>你的位置</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>第一阶段：止损期</strong></td>
+                            <td>靠本能和运气</td>
+                            <td>先保命，不追求效率</td>
+                            <td>你今天弹跳躲开，已经做到了</td>
+                        </tr>
+                        <tr>
+                            <td><strong>第二阶段：学习期</strong></td>
+                            <td>建立新的信号框架</td>
+                            <td>学习识别间接信号，降低对转向灯的依赖</td>
+                            <td>你现在应该进入这个阶段</td>
+                        </tr>
+                        <tr>
+                            <td><strong>第三阶段：熟练期</strong></td>
+                            <td>多信号快速整合</td>
+                            <td>在确保安全的前提下提升通过效率</td>
+                            <td>未来的目标</td>
+                        </tr>
+                        <tr>
+                            <td><strong>第四阶段：预判期</strong></td>
+                            <td>提前识别风险场景</td>
+                            <td>在车辆靠近前就开始评估</td>
+                            <td>长期目标</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="highlight-box">
+                    <h4>📍 你现在处于：从第一阶段向第二阶段过渡</h4>
+                    <p style="margin-top: 15px;"><strong>旧阶段的问题：</strong></p>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li>依赖单一信号（转向灯）</li>
+                        <li>快速下结论（猜测→判断→行动）</li>
+                        <li>效率优先的思维惯性</li>
+                    </ul>
+                    <p style="margin-top: 15px;"><strong>新阶段的要求：</strong></p>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li>建立"不确定性优先"原则：当信号不明确时，默认存在风险</li>
+                        <li>培养"多信号整合"能力：车速、车队行为、道路环境、司机视线</li>
+                        <li>接受"等待也是效率"：在安全问题上，一次等待的时间成本远低于一次事故</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 执行路线 -->
+            <div class="section">
+                <h2 class="section-title">四、执行路线建议</h2>
+                
+                <div class="quote">
+                    "指挥员的正确的部署来源于正确的决心，正确的决心来源于正确的判断，正确的判断来源于周到的和必要的侦察，和对于各种侦察材料的联贯起来的思索。"
+                    <div class="source">—— 《中国革命战争的战略问题》</div>
+                </div>
+
+                <!-- 路线1 -->
+                <div class="route-card primary">
+                    <h4><span class="route-number">1</span>信号框架升级（核心路线）</h4>
+                    <p style="margin-bottom: 15px; color: #666;"><strong>适用前提：</strong>你愿意改变现有的判断习惯</p>
+                    
+                    <div class="checklist">
+                        <h5>第一步：建立"不确定性优先"原则</h5>
+                        <ol>
+                            <li>当车辆不打灯时，不猜测它要去哪，而是默认"它的意图不确定"</li>
+                            <li>不确定 = 有风险 = 需要额外确认</li>
+                        </ol>
+                    </div>
+
+                    <div class="checklist">
+                        <h5>第二步：建立多信号检查清单</h5>
+                        <p style="margin-bottom: 10px; font-size: 14px; color: #666;">看到车辆时，按顺序检查：</p>
+                        <ol>
+                            <li><strong>转向灯</strong>（如果打灯，判断明确）</li>
+                            <li><strong>车速</strong>（如果很慢，暗示非常规动作）</li>
+                            <li><strong>前车行为</strong>（如果前车都转向，暗示路径约束）</li>
+                            <li><strong>司机视线</strong>（如果司机没看你，暗示他没注意到你）</li>
+                            <li><strong>道路环境</strong>（如果有障碍物/停车，暗示可能需要绕行）</li>
+                        </ol>
+                    </div>
+
+                    <div class="checklist">
+                        <h5>第三步：建立决策阈值</h5>
+                        <ol>
+                            <li>1个高置信度信号（如转向灯）→ 可以判断</li>
+                            <li>2个及以上中置信度信号（如慢速+前车转向）→ 保守处理，等待确认</li>
+                            <li>信号冲突或不足 → 默认等待</li>
+                        </ol>
+                    </div>
+
+                    <p style="margin-top: 15px;"><strong>最大风险：</strong>初期可能会过度等待，效率下降</p>
+                    <p><strong>观察信号：</strong>当你发现自己开始注意车速和前车行为时，说明新框架正在建立</p>
+                </div>
+
+                <!-- 路线2 -->
+                <div class="route-card">
+                    <h4><span class="route-number">2</span>场景分类策略（辅助路线）</h4>
+                    <p style="margin-bottom: 15px; color: #666;"><strong>适用前提：</strong>你希望在不同场景用不同策略</p>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>场景</th>
+                                <th>特点</th>
+                                <th>策略</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>学校场景</strong></td>
+                                <td>车速慢、车辆多、司机可能是学生（经验不足）</td>
+                                <td>默认所有车辆意图不明，优先使用"等待观察"</td>
+                            </tr>
+                            <tr>
+                                <td><strong>主干道场景</strong></td>
+                                <td>车速快、规则相对明确</td>
+                                <td>依赖交通灯和斑马线，不依赖车辆转向灯</td>
+                            </tr>
+                            <tr>
+                                <td><strong>停车场/小区场景</strong></td>
+                                <td>车速极慢、随时停车、随时转向</td>
+                                <td>与车辆保持眼神接触，确认司机看到你后再通过</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 路线3 -->
+                <div class="route-card">
+                    <h4><span class="route-number">3</span>实践检验与复盘（长期路线）</h4>
+                    <p style="margin-bottom: 15px; color: #666;"><strong>适用前提：</strong>你希望持续提升判断能力</p>
+                    
+                    <div class="checklist">
+                        <h5>每次过马路后快速复盘</h5>
+                        <ol>
+                            <li>刚才那辆车，我捕捉到了什么信号？</li>
+                            <li>我的判断是什么？实际发生了什么？</li>
+                            <li>有没有我没注意到的信号？</li>
+                            <li>下次类似情况，我可以怎么做？</li>
+                        </ol>
+                    </div>
+
+                    <div class="checklist">
+                        <h5>定期回顾</h5>
+                        <ol>
+                            <li>每周回顾一次"惊险时刻"</li>
+                            <li>每月总结一次信号识别的进步</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 总结 -->
+            <div class="section">
+                <h2 class="section-title">五、总结：用毛选的话来概括</h2>
+                
+                <div class="highlight-box">
+                    <h4>📖 核心方法论提炼</h4>
+                    
+                    <div class="quote" style="margin: 20px 0;">
+                        "没有调查，没有发言权"
+                        <div class="source">—— 《反对本本主义》</div>
+                    </div>
+                    <p style="margin-bottom: 20px;">在你今天的事件中，你其实做了调查（观察到慢速和前车转向），但没有给这些调查结果足够的发言权（权重）。</p>
+
+                    <div class="quote" style="margin: 20px 0;">
+                        "主要矛盾在事物发展中起着领导的、决定的作用"
+                        <div class="source">—— 《矛盾论》</div>
+                    </div>
+                    <p style="margin-bottom: 20px;">在这个问题中，司机不打灯造成的信息缺失是主要矛盾，你的判断失误是次要矛盾的表现。</p>
+
+                    <div class="quote" style="margin: 20px 0;">
+                        "战略上藐视敌人，战术上重视敌人"
+                        <div class="source">—— 《论持久战》</div>
+                    </div>
+                    <p style="margin-bottom: 20px;">战略上，你有能力建立更好的判断框架；战术上，每一次过马路都要认真对待，不轻视任何风险信号。</p>
+
+                    <div class="quote" style="margin: 20px 0;">
+                        "从战争中学习战争"
+                        <div class="source">—— 《中国革命战争的战略问题》</div>
+                    </div>
+                    <p>最好的学习方式不是看书，而是在每次过马路后做快速复盘，把经验转化为能力。</p>
+                </div>
+            </div>
+
+            <!-- 行动清单 -->
+            <div class="section">
+                <h2 class="section-title">六、立即行动清单</h2>
+                
+                <div class="checklist">
+                    <h5>今天就可以开始</h5>
+                    <ol>
+                        <li>下次过马路时，刻意观察车辆的车速（不只是转向灯）</li>
+                        <li>记住今天的教训：慢速车辆 = 意图不确定 = 需要额外确认</li>
+                        <li>告诉自己：等待 3 秒钟的时间成本，远低于一次事故</li>
+                    </ol>
+                </div>
+
+                <div class="checklist">
+                    <h5>本周建立</h5>
+                    <ol>
+                        <li>在脑海中建立"多信号检查清单"</li>
+                        <li>每次过马路后，花 10 秒钟快速复盘</li>
+                        <li>记录一次"我成功识别了风险信号"的经历</li>
+                    </ol>
+                </div>
+
+                <div class="checklist">
+                    <h5>本月目标</h5>
+                    <ol>
+                        <li>形成新的判断习惯：先看车速，再看转向灯</li>
+                        <li>建立"不确定性优先"的默认心态</li>
+                        <li>回顾本报告，检查自己的进步</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>本报告基于《毛泽东选集》方法论框架生成</p>
+            <p style="margin-top: 10px; font-size: 12px;">生成日期：2026年4月12日 | 保存位置：VigaPlanner/docs</p>
+        </div>
+    </div>
+</body>
+</html>
